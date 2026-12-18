@@ -1,0 +1,4452 @@
+#about.html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About - AI Deepfake Detector</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="auth-styles.css">
+    <link rel="stylesheet" href="results-styles.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+    <div class="background-animation"></div>
+    
+    <header class="header">
+        <div class="logo">
+            <i class="fas fa-shield-alt"></i>
+            <span>AI Deepfake Detector</span>
+        </div>
+        <nav class="nav">
+            <a href="index.html" class="nav-link">Home</a>
+            <a href="#" class="nav-link active">About</a>
+            <a href="login.html" class="nav-link">Login</a>
+            <a href="register.html" class="nav-link">Register</a>
+        </nav>
+    </header>
+
+    <main class="about-container">
+        <section class="about-hero">
+            <h1>About AI Deepfake Detector</h1>
+            <p>Protecting digital authenticity with cutting-edge artificial intelligence</p>
+        </section>
+
+        <section class="about-content">
+            <div class="about-section">
+                <div class="section-icon">
+                    <i class="fas fa-brain"></i>
+                </div>
+                <div class="section-text">
+                    <h2>Our Mission</h2>
+                    <p>We're dedicated to combating the spread of deepfake content by providing accessible, accurate AI-powered detection tools. Our mission is to preserve trust in digital media and protect individuals from malicious manipulation.</p>
+                </div>
+            </div>
+
+            <div class="about-section">
+                <div class="section-text">
+                    <h2>Advanced Technology</h2>
+                    <p>Our detection system uses state-of-the-art convolutional neural networks trained on thousands of real and synthetic media samples. The model analyzes subtle patterns invisible to the human eye to identify AI-generated content with over 95% accuracy.</p>
+                </div>
+                <div class="section-icon">
+                    <i class="fas fa-cogs"></i>
+                </div>
+            </div>
+
+            <div class="about-section">
+                <div class="section-icon">
+                    <i class="fas fa-shield-check"></i>
+                </div>
+                <div class="section-text">
+                    <h2>Privacy & Security</h2>
+                    <p>We prioritize your privacy. All uploaded files are processed securely and automatically deleted after analysis. No personal data is stored, and all communications are encrypted to ensure your content remains confidential.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="stats-section">
+            <h2>Our Impact</h2>
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <div class="stat-number">95%</div>
+                    <div class="stat-label">Detection Accuracy</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number">15K+</div>
+                    <div class="stat-label">Training Samples</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number">< 5s</div>
+                    <div class="stat-label">Analysis Time</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number">100%</div>
+                    <div class="stat-label">Privacy Protected</div>
+                </div>
+            </div>
+        </section>
+
+        <section class="tech-section">
+            <h2>Technology Stack</h2>
+            <div class="tech-grid">
+                <div class="tech-item">
+                    <i class="fab fa-python"></i>
+                    <h3>Python</h3>
+                    <p>Backend processing and AI model implementation</p>
+                </div>
+                <div class="tech-item">
+                    <i class="fas fa-brain"></i>
+                    <h3>TensorFlow</h3>
+                    <p>Deep learning framework for neural network training</p>
+                </div>
+                <div class="tech-item">
+                    <i class="fas fa-eye"></i>
+                    <h3>OpenCV</h3>
+                    <p>Computer vision library for image and video processing</p>
+                </div>
+                <div class="tech-item">
+                    <i class="fab fa-js-square"></i>
+                    <h3>JavaScript</h3>
+                    <p>Interactive frontend and user experience</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="team-section">
+            <h2>How It Works</h2>
+            <div class="process-steps">
+                <div class="step">
+                    <div class="step-number">1</div>
+                    <h3>Upload Content</h3>
+                    <p>Upload your image or video file through our secure interface</p>
+                </div>
+                <div class="step">
+                    <div class="step-number">2</div>
+                    <h3>AI Analysis</h3>
+                    <p>Our neural network analyzes the content for deepfake indicators</p>
+                </div>
+                <div class="step">
+                    <div class="step-number">3</div>
+                    <h3>Get Results</h3>
+                    <p>Receive detailed analysis with confidence scores and explanations</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="results-section">
+            <h2>Understanding Your Results</h2>
+            <div class="results-grid">
+                <div class="result-card authentic">
+                    <div class="result-icon">
+                        <i class="fas fa-check-circle"></i>
+                    </div>
+                    <h3>Authentic Content</h3>
+                    <div class="confidence-example">Confidence: 85-99%</div>
+                    <p>This indicates the content appears to be genuine and unmodified. High confidence scores (above 85%) suggest the media is likely real.</p>
+                    <ul>
+                        <li>Natural facial movements and expressions</li>
+                        <li>Consistent lighting and shadows</li>
+                        <li>No digital artifacts detected</li>
+                    </ul>
+                </div>
+                
+                <div class="result-card deepfake">
+                    <div class="result-icon">
+                        <i class="fas fa-exclamation-triangle"></i>
+                    </div>
+                    <h3>Deepfake Detected</h3>
+                    <div class="confidence-example">Confidence: 70-95%</div>
+                    <p>This indicates the content may be AI-generated or digitally manipulated. Higher confidence scores suggest stronger evidence of manipulation.</p>
+                    <ul>
+                        <li>Unnatural facial features or movements</li>
+                        <li>Inconsistent lighting or blurring</li>
+                        <li>Digital artifacts around face edges</li>
+                    </ul>
+                </div>
+                
+                <div class="result-card uncertain">
+                    <div class="result-icon">
+                        <i class="fas fa-question-circle"></i>
+                    </div>
+                    <h3>Uncertain Results</h3>
+                    <div class="confidence-example">Confidence: 50-70%</div>
+                    <p>When confidence is low, the AI cannot definitively classify the content. This may occur with low-quality media or sophisticated deepfakes.</p>
+                    <ul>
+                        <li>Poor video/image quality</li>
+                        <li>Advanced manipulation techniques</li>
+                        <li>Recommend manual verification</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="interpretation-guide">
+                <h3>How to Interpret Confidence Scores</h3>
+                <div class="confidence-bars">
+                    <div class="confidence-bar">
+                        <div class="bar high"></div>
+                        <span>90-99%: Very High Confidence</span>
+                    </div>
+                    <div class="confidence-bar">
+                        <div class="bar medium-high"></div>
+                        <span>80-89%: High Confidence</span>
+                    </div>
+                    <div class="confidence-bar">
+                        <div class="bar medium"></div>
+                        <span>70-79%: Medium Confidence</span>
+                    </div>
+                    <div class="confidence-bar">
+                        <div class="bar low"></div>
+                        <span>50-69%: Low Confidence - Manual Review Recommended</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="cta-section">
+            <h2>Ready to Detect Deepfakes?</h2>
+            <p>Join thousands of users protecting digital authenticity</p>
+            <div class="cta-buttons">
+                <a href="register.html" class="cta-btn primary">
+                    <i class="fas fa-user-plus"></i>
+                    Get Started
+                </a>
+                <a href="predict.html" class="cta-btn secondary">
+                    <i class="fas fa-search"></i>
+                    Try Demo
+                </a>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <p>&copy; 2024 AI Deepfake Detector. Protecting digital authenticity.</p>
+    </footer>
+</body>
+</html>
+
+
+#auth-styles.css
+/* Authentication Pages */
+.auth-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: calc(100vh - 80px);
+    padding: 2rem;
+}
+
+.auth-card {
+    background: rgba(255, 255, 255, 0.95);
+    backdrop-filter: blur(10px);
+    border-radius: 20px;
+    padding: 3rem;
+    width: 100%;
+    max-width: 450px;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+}
+
+.auth-header {
+    text-align: center;
+    margin-bottom: 2rem;
+}
+
+.auth-header i {
+    font-size: 3rem;
+    color: #667eea;
+    margin-bottom: 1rem;
+}
+
+.auth-header h2 {
+    color: #333;
+    margin-bottom: 0.5rem;
+}
+
+.auth-header p {
+    color: #666;
+}
+
+.form-group {
+    margin-bottom: 1.5rem;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 0.5rem;
+    color: #333;
+    font-weight: 500;
+}
+
+.input-group {
+    position: relative;
+    display: flex;
+    align-items: center;
+}
+
+.input-group i {
+    position: absolute;
+    left: 1rem;
+    color: #667eea;
+    z-index: 2;
+}
+
+.input-group input {
+    width: 100%;
+    padding: 1rem 1rem 1rem 3rem;
+    border: 2px solid #e9ecef;
+    border-radius: 10px;
+    font-size: 1rem;
+    transition: all 0.3s ease;
+}
+
+.input-group input:focus {
+    outline: none;
+    border-color: #667eea;
+    box-shadow: 0 0 0 3px rgba(102, 126, 234, 0.1);
+}
+
+.toggle-password {
+    position: absolute;
+    right: 1rem;
+    background: none;
+    border: none;
+    color: #666;
+    cursor: pointer;
+    padding: 0.5rem;
+}
+
+.password-strength {
+    margin-top: 0.5rem;
+    font-size: 0.9rem;
+    font-weight: 500;
+}
+
+.password-strength.weak { color: #dc3545; }
+.password-strength.medium { color: #fd7e14; }
+.password-strength.strong { color: #28a745; }
+
+.form-options {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 2rem;
+    font-size: 0.9rem;
+}
+
+.checkbox-container {
+    display: flex;
+    align-items: center;
+    cursor: pointer;
+}
+
+.checkbox-container input {
+    margin-right: 0.5rem;
+}
+
+.forgot-link {
+    color: #667eea;
+    text-decoration: none;
+}
+
+.forgot-link:hover {
+    text-decoration: underline;
+}
+
+.auth-btn {
+    width: 100%;
+    background: linear-gradient(45deg, #667eea, #764ba2);
+    color: white;
+    border: none;
+    padding: 1rem 2rem;
+    border-radius: 10px;
+    font-size: 1.1rem;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+}
+
+.auth-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 10px 20px rgba(102, 126, 234, 0.3);
+}
+
+.auth-footer {
+    text-align: center;
+    margin-top: 2rem;
+    color: #666;
+}
+
+.auth-footer a {
+    color: #667eea;
+    text-decoration: none;
+}
+
+.auth-footer a:hover {
+    text-decoration: underline;
+}
+
+/* About Page */
+.about-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 2rem;
+    color: white;
+}
+
+.about-hero {
+    text-align: center;
+    margin-bottom: 4rem;
+}
+
+.about-hero h1 {
+    font-size: 3.5rem;
+    margin-bottom: 1rem;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+}
+
+.about-content {
+    margin-bottom: 4rem;
+}
+
+.about-section {
+    display: grid;
+    grid-template-columns: 1fr 3fr;
+    gap: 2rem;
+    align-items: center;
+    margin-bottom: 3rem;
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(10px);
+    border-radius: 15px;
+    padding: 2rem;
+}
+
+.about-section:nth-child(even) {
+    grid-template-columns: 3fr 1fr;
+}
+
+.section-icon {
+    text-align: center;
+}
+
+.section-icon i {
+    font-size: 4rem;
+    color: #f093fb;
+}
+
+.section-text h2 {
+    font-size: 2rem;
+    margin-bottom: 1rem;
+}
+
+.stats-section {
+    text-align: center;
+    margin-bottom: 4rem;
+}
+
+.stats-section h2 {
+    font-size: 2.5rem;
+    margin-bottom: 2rem;
+}
+
+.stats-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 2rem;
+}
+
+.stat-card {
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(10px);
+    border-radius: 15px;
+    padding: 2rem;
+    text-align: center;
+}
+
+.stat-number {
+    font-size: 3rem;
+    font-weight: bold;
+    color: #f093fb;
+    margin-bottom: 0.5rem;
+}
+
+.stat-label {
+    font-size: 1.1rem;
+    opacity: 0.9;
+}
+
+.tech-section {
+    margin-bottom: 4rem;
+}
+
+.tech-section h2 {
+    text-align: center;
+    font-size: 2.5rem;
+    margin-bottom: 2rem;
+}
+
+.tech-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 2rem;
+}
+
+.tech-item {
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(10px);
+    border-radius: 15px;
+    padding: 2rem;
+    text-align: center;
+    transition: all 0.3s ease;
+}
+
+.tech-item:hover {
+    transform: translateY(-10px);
+}
+
+.tech-item i {
+    font-size: 3rem;
+    color: #f093fb;
+    margin-bottom: 1rem;
+}
+
+.tech-item h3 {
+    margin-bottom: 1rem;
+}
+
+.process-steps {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2rem;
+    margin-top: 2rem;
+}
+
+.step {
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(10px);
+    border-radius: 15px;
+    padding: 2rem;
+    text-align: center;
+    position: relative;
+}
+
+.step-number {
+    width: 60px;
+    height: 60px;
+    background: linear-gradient(45deg, #f093fb, #f5576c);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.5rem;
+    font-weight: bold;
+    margin: 0 auto 1rem;
+}
+
+.cta-section {
+    text-align: center;
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(10px);
+    border-radius: 20px;
+    padding: 3rem;
+}
+
+.cta-section h2 {
+    font-size: 2.5rem;
+    margin-bottom: 1rem;
+}
+
+.cta-buttons {
+    display: flex;
+    gap: 1rem;
+    justify-content: center;
+    margin-top: 2rem;
+}
+
+.cta-btn {
+    padding: 1rem 2rem;
+    border-radius: 25px;
+    text-decoration: none;
+    font-weight: 500;
+    transition: all 0.3s ease;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.cta-btn.primary {
+    background: linear-gradient(45deg, #f093fb, #f5576c);
+    color: white;
+}
+
+.cta-btn.secondary {
+    background: transparent;
+    color: white;
+    border: 2px solid white;
+}
+
+.cta-btn:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+}
+
+/* Predict Page */
+.predict-container {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 2rem;
+}
+
+.predict-header {
+    text-align: center;
+    color: white;
+    margin-bottom: 3rem;
+}
+
+.predict-header h1 {
+    font-size: 3rem;
+    margin-bottom: 1rem;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+}
+
+.user-menu {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    color: white;
+}
+
+.logout-btn {
+    background: rgba(255, 255, 255, 0.2);
+    color: white;
+    border: none;
+    padding: 0.5rem;
+    border-radius: 50%;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.logout-btn:hover {
+    background: rgba(255, 255, 255, 0.3);
+}
+
+.progress-bar {
+    background: #e9ecef;
+    height: 8px;
+    border-radius: 4px;
+    margin-top: 1rem;
+    overflow: hidden;
+}
+
+.progress-fill {
+    height: 100%;
+    background: linear-gradient(45deg, #667eea, #764ba2);
+    border-radius: 4px;
+    transition: width 0.3s ease;
+    width: 0%;
+}
+
+.result-details {
+    background: #f8f9fa;
+    border-radius: 10px;
+    padding: 1rem;
+    margin: 1rem 0;
+}
+
+.detail-item {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 0.5rem;
+}
+
+.detail-label {
+    font-weight: 500;
+    color: #666;
+}
+
+.detail-value {
+    color: #333;
+}
+
+.history-section {
+    background: rgba(255, 255, 255, 0.95);
+    border-radius: 20px;
+    padding: 2rem;
+    margin-top: 3rem;
+}
+
+.history-section h2 {
+    color: #333;
+    margin-bottom: 1.5rem;
+    text-align: center;
+}
+
+.history-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem;
+    border-bottom: 1px solid #e9ecef;
+    transition: all 0.3s ease;
+}
+
+.history-item:hover {
+    background: #f8f9fa;
+}
+
+.history-info h4 {
+    color: #333;
+    margin-bottom: 0.25rem;
+}
+
+.history-info p {
+    color: #666;
+    font-size: 0.9rem;
+}
+
+.history-result {
+    display: flex;
+    gap: 0.5rem;
+    align-items: center;
+}
+
+.result-badge {
+    padding: 0.25rem 0.75rem;
+    border-radius: 15px;
+    font-size: 0.8rem;
+    font-weight: 500;
+}
+
+.history-result.real .result-badge {
+    background: #d4edda;
+    color: #155724;
+}
+
+.history-result.fake .result-badge {
+    background: #f8d7da;
+    color: #721c24;
+}
+
+.confidence-badge {
+    font-weight: bold;
+    color: #666;
+}
+
+.no-history {
+    text-align: center;
+    color: #666;
+    font-style: italic;
+    padding: 2rem;
+}
+
+@media (max-width: 768px) {
+    .about-section {
+        grid-template-columns: 1fr;
+        text-align: center;
+    }
+    
+    .about-section:nth-child(even) {
+        grid-template-columns: 1fr;
+    }
+    
+    .cta-buttons {
+        flex-direction: column;
+        align-items: center;
+    }
+    
+    .history-item {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 0.5rem;
+    }
+}
+
+#fontawesome.css
+/* Font Awesome Icons - Local fallback */
+.fas, .fa {
+    font-family: Arial, sans-serif;
+    font-style: normal;
+    font-weight: bold;
+}
+
+.fa-shield-alt:before { content: "🛡️"; }
+.fa-sign-in-alt:before { content: "🔑"; }
+.fa-user-plus:before { content: "👤"; }
+.fa-envelope:before { content: "✉️"; }
+.fa-lock:before { content: "🔒"; }
+.fa-eye:before { content: "👁️"; }
+.fa-eye-slash:before { content: "🙈"; }
+.fa-user:before { content: "👤"; }
+.fa-cloud-upload-alt:before { content: "☁️"; }
+.fa-folder-open:before { content: "📁"; }
+.fa-search:before { content: "🔍"; }
+.fa-times:before { content: "❌"; }
+.fa-check-circle:before { content: "✅"; }
+.fa-exclamation-triangle:before { content: "⚠️"; }
+.fa-redo:before { content: "🔄"; }
+.fa-sign-out-alt:before { content: "🚪"; }
+.fa-brain:before { content: "🧠"; }
+.fa-bolt:before { content: "⚡"; }
+.fa-shield-check:before { content: "🛡️"; }
+.fa-cogs:before { content: "⚙️"; }
+.fa-js-square:before { content: "JS"; }
+.fab.fa-python:before { content: "🐍"; }
+
+#home-styles.css
+/* Home Page Specific Styles */
+.home-main {
+    min-height: 100vh;
+}
+
+.hero-banner {
+    padding: 4rem 2rem;
+    max-width: 1400px;
+    margin: 0 auto;
+}
+
+.hero-content {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 4rem;
+    align-items: center;
+    min-height: 70vh;
+}
+
+.hero-text {
+    color: white;
+}
+
+.hero-title {
+    font-size: 4rem;
+    font-weight: 800;
+    line-height: 1.1;
+    margin-bottom: 2rem;
+}
+
+.gradient-text {
+    background: linear-gradient(45deg, #f093fb, #f5576c, #4facfe);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+.hero-description {
+    font-size: 1.3rem;
+    line-height: 1.6;
+    margin-bottom: 3rem;
+    opacity: 0.9;
+}
+
+.hero-buttons {
+    display: flex;
+    gap: 1.5rem;
+}
+
+.hero-btn {
+    padding: 1.2rem 2.5rem;
+    border-radius: 50px;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 1.1rem;
+    transition: all 0.3s ease;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.8rem;
+}
+
+.hero-btn.primary {
+    background: linear-gradient(45deg, #f093fb, #f5576c);
+    color: white;
+    box-shadow: 0 10px 30px rgba(240, 147, 251, 0.4);
+}
+
+.hero-btn.secondary {
+    background: transparent;
+    color: white;
+    border: 2px solid rgba(255, 255, 255, 0.3);
+    backdrop-filter: blur(10px);
+}
+
+.hero-btn:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.3);
+}
+
+.hero-visual {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.floating-cards {
+    position: relative;
+    width: 300px;
+    height: 400px;
+}
+
+.demo-card {
+    position: absolute;
+    width: 200px;
+    padding: 1.5rem;
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(15px);
+    border-radius: 20px;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    animation: float 6s ease-in-out infinite;
+}
+
+.demo-card.real {
+    top: 50px;
+    left: 0;
+    border-left: 4px solid #28a745;
+}
+
+.demo-card.fake {
+    bottom: 50px;
+    right: 0;
+    border-left: 4px solid #dc3545;
+    animation-delay: -3s;
+}
+
+.card-header {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    margin-bottom: 1rem;
+    color: white;
+    font-weight: 600;
+}
+
+.demo-card.real .card-header i {
+    color: #28a745;
+}
+
+.demo-card.fake .card-header i {
+    color: #dc3545;
+}
+
+.confidence-demo {
+    background: rgba(0, 0, 0, 0.3);
+    padding: 0.5rem 1rem;
+    border-radius: 15px;
+    text-align: center;
+    color: white;
+    font-weight: bold;
+}
+
+@keyframes float {
+    0%, 100% { transform: translateY(0px); }
+    50% { transform: translateY(-20px); }
+}
+
+.trust-indicators {
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(10px);
+    padding: 3rem 2rem;
+    margin: 2rem auto;
+    max-width: 1200px;
+    border-radius: 20px;
+}
+
+.trust-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 2rem;
+    text-align: center;
+}
+
+.trust-item {
+    color: white;
+}
+
+.trust-number {
+    font-size: 3rem;
+    font-weight: bold;
+    background: linear-gradient(45deg, #f093fb, #f5576c);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    margin-bottom: 0.5rem;
+}
+
+.trust-label {
+    font-size: 1.1rem;
+    opacity: 0.9;
+}
+
+.problem-solution {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 4rem;
+    max-width: 1200px;
+    margin: 4rem auto;
+    padding: 0 2rem;
+}
+
+.problem-side, .solution-side {
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(10px);
+    border-radius: 20px;
+    padding: 3rem;
+    color: white;
+}
+
+.problem-side {
+    border-left: 4px solid #dc3545;
+}
+
+.solution-side {
+    border-left: 4px solid #28a745;
+}
+
+.problem-side h2, .solution-side h2 {
+    font-size: 2.5rem;
+    margin-bottom: 2rem;
+    text-align: center;
+}
+
+.problem-stats, .solution-features {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+.stat-item {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    padding: 1rem;
+    background: rgba(220, 53, 69, 0.1);
+    border-radius: 10px;
+}
+
+.stat-number {
+    font-size: 2rem;
+    font-weight: bold;
+    color: #dc3545;
+    min-width: 80px;
+}
+
+.stat-text {
+    opacity: 0.9;
+}
+
+.feature-item {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    padding: 1rem;
+    background: rgba(40, 167, 69, 0.1);
+    border-radius: 10px;
+}
+
+.feature-item i {
+    font-size: 1.5rem;
+    color: #28a745;
+    min-width: 30px;
+}
+
+/* Carousel Styles */
+.carousel-section {
+    max-width: 1200px;
+    margin: 4rem auto;
+    padding: 0 2rem;
+    text-align: center;
+}
+
+.carousel-section h2 {
+    font-size: 3rem;
+    color: white;
+    margin-bottom: 3rem;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+}
+
+.carousel-container {
+    position: relative;
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(15px);
+    border-radius: 25px;
+    padding: 3rem;
+    overflow: hidden;
+}
+
+.carousel-track {
+    position: relative;
+    width: 100%;
+    height: 400px;
+}
+
+.carousel-slide {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    opacity: 0;
+    transition: opacity 0.5s ease;
+    display: flex;
+    align-items: center;
+}
+
+.carousel-slide.active {
+    opacity: 1;
+    z-index: 1;
+}
+
+.slide-content {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 3rem;
+    align-items: center;
+    width: 100%;
+    height: 100%;
+}
+
+.slide-image {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 300px;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    border-radius: 20px;
+    position: relative;
+    overflow: hidden;
+}
+
+.slide-image::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><defs><pattern id="grid" width="10" height="10" patternUnits="userSpaceOnUse"><path d="M 10 0 L 0 0 0 10" fill="none" stroke="rgba(255,255,255,0.1)" stroke-width="0.5"/></pattern></defs><rect width="100" height="100" fill="url(%23grid)"/></svg>');
+}
+
+.demo-result {
+    background: rgba(255, 255, 255, 0.95);
+    padding: 2rem;
+    border-radius: 15px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1rem;
+    font-weight: bold;
+    z-index: 2;
+    position: relative;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+}
+
+.demo-result.real {
+    color: #28a745;
+    border-left: 5px solid #28a745;
+}
+
+.demo-result.fake {
+    color: #dc3545;
+    border-left: 5px solid #dc3545;
+}
+
+.demo-result.processing {
+    color: #007bff;
+    border-left: 5px solid #007bff;
+}
+
+.demo-result i {
+    font-size: 3rem;
+}
+
+.slide-text {
+    color: white;
+    text-align: left;
+}
+
+.slide-text h3 {
+    font-size: 2.5rem;
+    margin-bottom: 1.5rem;
+    background: linear-gradient(45deg, #f093fb, #f5576c);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+.slide-text p {
+    font-size: 1.2rem;
+    line-height: 1.6;
+    opacity: 0.9;
+}
+
+.carousel-btn {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background: rgba(255, 255, 255, 0.2);
+    border: none;
+    color: white;
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    backdrop-filter: blur(10px);
+}
+
+.carousel-btn:hover {
+    background: rgba(255, 255, 255, 0.3);
+    transform: translateY(-50%) scale(1.1);
+}
+
+.carousel-btn.prev {
+    left: 20px;
+}
+
+.carousel-btn.next {
+    right: 20px;
+}
+
+.carousel-dots {
+    display: flex;
+    justify-content: center;
+    gap: 1rem;
+    margin-top: 2rem;
+}
+
+.dot {
+    width: 15px;
+    height: 15px;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.3);
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.dot.active {
+    background: linear-gradient(45deg, #f093fb, #f5576c);
+    transform: scale(1.2);
+}
+
+@media (max-width: 768px) {
+    .hero-content {
+        grid-template-columns: 1fr;
+        text-align: center;
+        gap: 2rem;
+    }
+    
+    .hero-title {
+        font-size: 2.5rem;
+    }
+    
+    .hero-buttons {
+        justify-content: center;
+        flex-wrap: wrap;
+    }
+    
+    .problem-solution {
+        grid-template-columns: 1fr;
+        gap: 2rem;
+    }
+    
+    .floating-cards {
+        width: 250px;
+        height: 300px;
+    }
+    
+    .demo-card {
+        width: 150px;
+        padding: 1rem;
+    }
+    
+    .slide-content {
+        grid-template-columns: 1fr;
+        gap: 2rem;
+        text-align: center;
+    }
+    
+    .slide-text {
+        text-align: center;
+    }
+    
+    .carousel-btn {
+        width: 40px;
+        height: 40px;
+    }
+    
+    .carousel-btn.prev {
+        left: 10px;
+    }
+    
+    .carousel-btn.next {
+        right: 10px;
+    }
+}
+
+#index.html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Deepfake Detector</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="home-styles.css">
+    <link rel="stylesheet" href="usecases-styles.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+    <div class="background-animation"></div>
+    
+    <header class="header">
+        <div class="logo">
+            <i class="fas fa-shield-alt"></i>
+            <span>AI Deepfake Detector</span>
+        </div>
+        <nav class="nav">
+            <a href="#" class="nav-link active">Home</a>
+            <a href="about.html" class="nav-link">About</a>
+            <a href="#" class="nav-link" onclick="checkAuthAndRedirect()">Predict</a>
+            <a href="login.html" class="nav-link">Login</a>
+            <a href="register.html" class="nav-link">Register</a>
+        </nav>
+    </header>
+
+    <main class="home-main">
+        <section class="hero-banner">
+            <div class="hero-content">
+                <div class="hero-text">
+                    <h1 class="hero-title">
+                        <span class="gradient-text">AI-Powered</span><br>
+                        Deepfake Detection
+                    </h1>
+                    <p class="hero-description">
+                        Protect yourself from digital deception with our cutting-edge artificial intelligence. 
+                        Detect manipulated images and videos with 95% accuracy in seconds.
+                    </p>
+                    <div class="hero-buttons">
+                        <a href="#" class="hero-btn primary" onclick="checkAuthAndRedirect()">
+                            <i class="fas fa-search"></i>
+                            Start Detection
+                        </a>
+                        <a href="about.html" class="hero-btn secondary">
+                            <i class="fas fa-info-circle"></i>
+                            Learn More
+                        </a>
+                    </div>
+                </div>
+                <div class="hero-visual">
+                    <div class="floating-cards">
+                        <div class="demo-card real">
+                            <div class="card-header">
+                                <i class="fas fa-check-circle"></i>
+                                <span>Authentic</span>
+                            </div>
+                            <div class="confidence-demo">95% Confidence</div>
+                        </div>
+                        <div class="demo-card fake">
+                            <div class="card-header">
+                                <i class="fas fa-exclamation-triangle"></i>
+                                <span>Deepfake</span>
+                            </div>
+                            <div class="confidence-demo">87% Confidence</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="trust-indicators">
+            <div class="trust-grid">
+                <div class="trust-item">
+                    <div class="trust-number">15,000+</div>
+                    <div class="trust-label">Files Analyzed</div>
+                </div>
+                <div class="trust-item">
+                    <div class="trust-number">95%</div>
+                    <div class="trust-label">Accuracy Rate</div>
+                </div>
+                <div class="trust-item">
+                    <div class="trust-number">< 5s</div>
+                    <div class="trust-label">Analysis Time</div>
+                </div>
+                <div class="trust-item">
+                    <div class="trust-number">100%</div>
+                    <div class="trust-label">Privacy Protected</div>
+                </div>
+            </div>
+        </section>
+
+        <section class="carousel-section">
+            <h2>See Our AI in Action</h2>
+            <div class="carousel-container">
+                <div class="carousel-track" id="carouselTrack">
+                    <div class="carousel-slide active">
+                        <div class="slide-content">
+                            <div class="slide-image">
+                                <div class="demo-result real">
+                                    <i class="fas fa-check-circle"></i>
+                                    <span>AUTHENTIC</span>
+                                </div>
+                            </div>
+                            <div class="slide-text">
+                                <h3>Real Image Detection</h3>
+                                <p>Our AI accurately identifies authentic content with 95% confidence, analyzing facial features, lighting, and digital signatures.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="carousel-slide">
+                        <div class="slide-content">
+                            <div class="slide-image">
+                                <div class="demo-result fake">
+                                    <i class="fas fa-exclamation-triangle"></i>
+                                    <span>DEEPFAKE</span>
+                                </div>
+                            </div>
+                            <div class="slide-text">
+                                <h3>Deepfake Detection</h3>
+                                <p>Advanced algorithms spot AI-generated content by detecting subtle inconsistencies invisible to the human eye.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="carousel-slide">
+                        <div class="slide-content">
+                            <div class="slide-image">
+                                <div class="demo-result processing">
+                                    <i class="fas fa-cog fa-spin"></i>
+                                    <span>ANALYZING</span>
+                                </div>
+                            </div>
+                            <div class="slide-text">
+                                <h3>Real-time Processing</h3>
+                                <p>Lightning-fast analysis processes your media in under 5 seconds using optimized neural networks.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <button class="carousel-btn prev" onclick="changeSlide(-1)">
+                    <i class="fas fa-chevron-left"></i>
+                </button>
+                <button class="carousel-btn next" onclick="changeSlide(1)">
+                    <i class="fas fa-chevron-right"></i>
+                </button>
+                <div class="carousel-dots">
+                    <span class="dot active" onclick="currentSlide(1)"></span>
+                    <span class="dot" onclick="currentSlide(2)"></span>
+                    <span class="dot" onclick="currentSlide(3)"></span>
+                </div>
+            </div>
+        </section>
+
+        <section class="usecases-section">
+            <h2>Real-World Applications</h2>
+            <div class="usecases-grid">
+                <div class="usecase-card">
+                    <div class="usecase-icon">
+                        <i class="fas fa-newspaper"></i>
+                    </div>
+                    <h3>Media & Journalism</h3>
+                    <p>Verify authenticity of news content, protect against misinformation campaigns, and maintain editorial integrity.</p>
+                    <div class="usecase-examples">
+                        <span>• News verification</span>
+                        <span>• Source authentication</span>
+                        <span>• Editorial fact-checking</span>
+                    </div>
+                </div>
+                
+                <div class="usecase-card">
+                    <div class="usecase-icon">
+                        <i class="fas fa-gavel"></i>
+                    </div>
+                    <h3>Legal & Forensics</h3>
+                    <p>Provide evidence analysis for legal proceedings, investigate digital crimes, and support forensic investigations.</p>
+                    <div class="usecase-examples">
+                        <span>• Court evidence</span>
+                        <span>• Criminal investigations</span>
+                        <span>• Digital forensics</span>
+                    </div>
+                </div>
+                
+                <div class="usecase-card">
+                    <div class="usecase-icon">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                    <h3>Personal Protection</h3>
+                    <p>Protect individuals from identity theft, revenge attacks, and unauthorized use of personal images.</p>
+                    <div class="usecase-examples">
+                        <span>• Identity protection</span>
+                        <span>• Privacy safeguards</span>
+                        <span>• Personal security</span>
+                    </div>
+                </div>
+                
+                <div class="usecase-card">
+                    <div class="usecase-icon">
+                        <i class="fas fa-building"></i>
+                    </div>
+                    <h3>Corporate Security</h3>
+                    <p>Safeguard business communications, verify employee content, and protect against corporate impersonation.</p>
+                    <div class="usecase-examples">
+                        <span>• Employee verification</span>
+                        <span>• Brand protection</span>
+                        <span>• Communication security</span>
+                    </div>
+                </div>
+                
+                <div class="usecase-card">
+                    <div class="usecase-icon">
+                        <i class="fas fa-graduation-cap"></i>
+                    </div>
+                    <h3>Education & Research</h3>
+                    <p>Support academic integrity, research authenticity, and educational content verification.</p>
+                    <div class="usecase-examples">
+                        <span>• Academic verification</span>
+                        <span>• Research integrity</span>
+                        <span>• Educational content</span>
+                    </div>
+                </div>
+                
+                <div class="usecase-card">
+                    <div class="usecase-icon">
+                        <i class="fas fa-share-alt"></i>
+                    </div>
+                    <h3>Social Media</h3>
+                    <p>Combat fake content on platforms, protect user authenticity, and maintain community trust.</p>
+                    <div class="usecase-examples">
+                        <span>• Content moderation</span>
+                        <span>• User protection</span>
+                        <span>• Platform integrity</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="problem-solution">
+            <div class="problem-side">
+                <h2>The Growing Threat</h2>
+                <div class="problem-stats">
+                    <div class="stat-item">
+                        <div class="stat-number">96%</div>
+                        <div class="stat-text">of deepfake videos are non-consensual</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-number">3x</div>
+                        <div class="stat-text">increase in deepfake incidents yearly</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-number">$12.3B</div>
+                        <div class="stat-text">estimated annual damage from deepfakes</div>
+                    </div>
+                </div>
+            </div>
+            <div class="solution-side">
+                <h2>Our Solution</h2>
+                <div class="solution-features">
+                    <div class="feature-item">
+                        <i class="fas fa-brain"></i>
+                        <div>
+                            <h4>Advanced AI Detection</h4>
+                            <p>State-of-the-art neural networks trained on millions of samples</p>
+                        </div>
+                    </div>
+                    <div class="feature-item">
+                        <i class="fas fa-clock"></i>
+                        <div>
+                            <h4>Real-time Analysis</h4>
+                            <p>Get results in seconds, not minutes or hours</p>
+                        </div>
+                    </div>
+                    <div class="feature-item">
+                        <i class="fas fa-lock"></i>
+                        <div>
+                            <h4>Privacy First</h4>
+                            <p>Your files are processed securely and never stored</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="features-section">
+            <h2>Why Choose Our AI Detector?</h2>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <i class="fas fa-brain"></i>
+                    <h3>Advanced AI</h3>
+                    <p>Powered by deep learning neural networks trained on thousands of samples</p>
+                </div>
+                <div class="feature-card">
+                    <i class="fas fa-bolt"></i>
+                    <h3>Fast Analysis</h3>
+                    <p>Get results in seconds with our optimized detection algorithms</p>
+                </div>
+                <div class="feature-card">
+                    <i class="fas fa-shield-check"></i>
+                    <h3>High Accuracy</h3>
+                    <p>Achieve over 95% accuracy in detecting deepfake content</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <p>&copy; 2024 AI Deepfake Detector. Protecting digital authenticity.</p>
+    </footer>
+
+    <script>
+        let currentSlideIndex = 0;
+        const slides = document.querySelectorAll('.carousel-slide');
+        const dots = document.querySelectorAll('.dot');
+
+        function showSlide(index) {
+            slides.forEach(slide => slide.classList.remove('active'));
+            dots.forEach(dot => dot.classList.remove('active'));
+            
+            slides[index].classList.add('active');
+            dots[index].classList.add('active');
+        }
+
+        function changeSlide(direction) {
+            currentSlideIndex += direction;
+            if (currentSlideIndex >= slides.length) currentSlideIndex = 0;
+            if (currentSlideIndex < 0) currentSlideIndex = slides.length - 1;
+            showSlide(currentSlideIndex);
+        }
+
+        function currentSlide(index) {
+            currentSlideIndex = index - 1;
+            showSlide(currentSlideIndex);
+        }
+
+        function checkAuthAndRedirect() {
+            const isLoggedIn = localStorage.getItem('isLoggedIn');
+            if (isLoggedIn === 'true') {
+                window.location.href = 'predict.html';
+            } else {
+                window.location.href = 'login.html';
+            }
+        }
+
+        // Auto-advance carousel
+        setInterval(() => {
+            changeSlide(1);
+        }, 5000);
+    </script>
+</body>
+</html>
+
+#login.html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login - AI Deepfake Detector</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="auth-styles.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link href="fontawesome.css" rel="stylesheet">
+</head>
+<body>
+    <div class="background-animation"></div>
+    
+    <header class="header">
+        <div class="logo">
+            <i class="fas fa-shield-alt"></i>
+            <span>AI Deepfake Detector</span>
+        </div>
+        <nav class="nav">
+            <a href="index.html" class="nav-link">Home</a>
+            <a href="about.html" class="nav-link">About</a>
+            <a href="register.html" class="nav-link">Register</a>
+        </nav>
+    </header>
+
+    <main class="auth-container">
+        <div class="auth-card">
+            <div class="auth-header">
+                <i class="fas fa-sign-in-alt"></i>
+                <h2>Welcome Back</h2>
+                <p>Sign in to access AI-powered deepfake detection</p>
+            </div>
+            
+            <form class="auth-form" id="loginForm">
+                <div class="form-group">
+                    <label for="email">Email Address</label>
+                    <div class="input-group">
+                        <i class="fas fa-envelope"></i>
+                        <input type="email" id="email" name="email" required placeholder="Enter your email">
+                    </div>
+                </div>
+                
+                <div class="form-group">
+                    <label for="password">Password</label>
+                    <div class="input-group">
+                        <i class="fas fa-lock"></i>
+                        <input type="password" id="password" name="password" required placeholder="Enter your password">
+                        <button type="button" class="toggle-password" onclick="togglePassword()">
+                            <i class="fas fa-eye" id="toggleIcon"></i>
+                        </button>
+                    </div>
+                </div>
+                
+                <div class="form-options">
+                    <label class="checkbox-container">
+                        <input type="checkbox" id="remember">
+                        <span class="checkmark"></span>
+                        Remember me
+                    </label>
+                    <a href="#" class="forgot-link">Forgot Password?</a>
+                </div>
+                
+                <button type="submit" class="auth-btn">
+                    <i class="fas fa-sign-in-alt"></i>
+                    Sign In
+                </button>
+            </form>
+            
+            <div class="auth-footer">
+                <p>Don't have an account? <a href="register.html">Create one here</a></p>
+            </div>
+        </div>
+    </main>
+
+    <script>
+        function togglePassword() {
+            const passwordInput = document.getElementById('password');
+            const toggleIcon = document.getElementById('toggleIcon');
+            
+            if (passwordInput.type === 'password') {
+                passwordInput.type = 'text';
+                toggleIcon.className = 'fas fa-eye-slash';
+            } else {
+                passwordInput.type = 'password';
+                toggleIcon.className = 'fas fa-eye';
+            }
+        }
+
+        document.addEventListener('DOMContentLoaded', function() {
+            document.getElementById('loginForm').addEventListener('submit', async function(e) {
+                e.preventDefault();
+                
+                const email = document.getElementById('email').value.trim();
+                const password = document.getElementById('password').value.trim();
+                
+                if (!email || !password) {
+                    alert('Please fill in all fields');
+                    return;
+                }
+                
+                try {
+                    const response = await fetch('http://127.0.0.1:5001/login', {
+                        method: 'POST',
+                        headers: {
+                            'Content-Type': 'application/json'
+                        },
+                        body: JSON.stringify({
+                            email: email,
+                            password: password
+                        })
+                    });
+                    
+                    const data = await response.json();
+                    
+                    if (response.ok) {
+                        // Store user data
+                        localStorage.setItem('isLoggedIn', 'true');
+                        localStorage.setItem('userId', data.user.id);
+                        localStorage.setItem('userEmail', data.user.email);
+                        localStorage.setItem('userName', data.user.fullName);
+                        
+                        window.location.href = 'predict.html';
+                    } else {
+                        if (response.status === 404) {
+                            alert('Email not found. Please register first.');
+                            window.location.href = 'register.html';
+                        } else {
+                            alert(data.error || 'Login failed');
+                        }
+                    }
+                } catch (error) {
+                    alert('Server error. Please make sure the backend is running.');
+                }
+            });
+        });
+    </script>
+</body>
+</html>
+
+#predict-styles.css
+/* Predict Page Specific Styles */
+.predict-main {
+    min-height: 100vh;
+    padding: 2rem 0;
+}
+
+/* User Menu Styles */
+.user-menu {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(10px);
+    padding: 0.5rem 1rem;
+    border-radius: 25px;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.user-avatar {
+    width: 35px;
+    height: 35px;
+    background: linear-gradient(45deg, #f093fb, #f5576c);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-size: 0.9rem;
+}
+
+.user-menu span {
+    color: white;
+    font-weight: 500;
+}
+
+.logout-btn {
+    background: rgba(220, 53, 69, 0.2);
+    border: none;
+    color: #dc3545;
+    padding: 0.5rem;
+    border-radius: 50%;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    width: 35px;
+    height: 35px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.logout-btn:hover {
+    background: rgba(220, 53, 69, 0.3);
+    transform: scale(1.1);
+}
+
+/* Hero Section */
+.predict-hero {
+    text-align: center;
+    padding: 3rem 2rem;
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.hero-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(10px);
+    padding: 0.5rem 1.5rem;
+    border-radius: 25px;
+    color: white;
+    font-size: 0.9rem;
+    margin-bottom: 2rem;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.hero-title {
+    font-size: 4rem;
+    font-weight: 800;
+    color: white;
+    margin-bottom: 1rem;
+    line-height: 1.1;
+}
+
+.gradient-text {
+    background: linear-gradient(45deg, #f093fb, #f5576c, #4facfe);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+.hero-subtitle {
+    font-size: 1.3rem;
+    color: rgba(255, 255, 255, 0.8);
+    line-height: 1.6;
+}
+
+/* Upload Section */
+.upload-section {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 0 2rem;
+}
+
+.upload-card {
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(15px);
+    border-radius: 25px;
+    padding: 3rem;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+}
+
+.upload-area {
+    text-align: center;
+    padding: 3rem;
+    border: 2px dashed rgba(255, 255, 255, 0.3);
+    border-radius: 20px;
+    transition: all 0.3s ease;
+    cursor: pointer;
+    position: relative;
+    overflow: hidden;
+}
+
+.upload-area:hover {
+    border-color: rgba(240, 147, 251, 0.6);
+    background: rgba(240, 147, 251, 0.05);
+}
+
+.upload-area.dragover {
+    border-color: #f093fb;
+    background: rgba(240, 147, 251, 0.1);
+    transform: scale(1.02);
+}
+
+.upload-visual {
+    margin-bottom: 2rem;
+}
+
+.upload-icon-container {
+    position: relative;
+    display: inline-block;
+    margin-bottom: 1.5rem;
+}
+
+.upload-icon {
+    font-size: 4rem;
+    color: #f093fb;
+    margin-bottom: 1rem;
+}
+
+.upload-pulse {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 80px;
+    height: 80px;
+    border: 2px solid rgba(240, 147, 251, 0.3);
+    border-radius: 50%;
+    animation: pulse 2s infinite;
+}
+
+@keyframes pulse {
+    0% {
+        transform: translate(-50%, -50%) scale(1);
+        opacity: 1;
+    }
+    100% {
+        transform: translate(-50%, -50%) scale(1.5);
+        opacity: 0;
+    }
+}
+
+.upload-text h3 {
+    color: white;
+    font-size: 1.5rem;
+    margin-bottom: 0.5rem;
+}
+
+.upload-text p {
+    color: rgba(255, 255, 255, 0.7);
+    font-size: 1rem;
+}
+
+.supported-formats {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 1.5rem;
+    margin: 2rem 0;
+}
+
+.format-item {
+    background: rgba(255, 255, 255, 0.05);
+    padding: 1.5rem;
+    border-radius: 15px;
+    text-align: center;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    cursor: default;
+}
+
+.format-item i {
+    font-size: 2rem;
+    color: #f093fb;
+    margin-bottom: 0.5rem;
+}
+
+.format-item span {
+    display: block;
+    color: white;
+    font-weight: 600;
+    margin-bottom: 0.25rem;
+}
+
+.format-item small {
+    color: rgba(255, 255, 255, 0.6);
+    font-size: 0.8rem;
+}
+
+.browse-btn {
+    background: linear-gradient(45deg, #f093fb, #f5576c);
+    color: white;
+    border: none;
+    padding: 1rem 2.5rem;
+    border-radius: 25px;
+    font-size: 1.1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.8rem;
+    box-shadow: 0 10px 30px rgba(240, 147, 251, 0.4);
+}
+
+.browse-btn:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 15px 40px rgba(240, 147, 251, 0.6);
+}
+
+/* File Preview */
+.file-preview-card {
+    background: rgba(255, 255, 255, 0.05);
+    border-radius: 20px;
+    padding: 2rem;
+    margin: 2rem 0;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.preview-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 1.5rem;
+}
+
+.preview-header h4 {
+    color: white;
+    font-size: 1.2rem;
+    margin: 0;
+}
+
+.remove-file {
+    background: rgba(220, 53, 69, 0.2);
+    border: none;
+    color: #dc3545;
+    padding: 0.5rem;
+    border-radius: 50%;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    width: 35px;
+    height: 35px;
+}
+
+.remove-file:hover {
+    background: rgba(220, 53, 69, 0.3);
+    transform: scale(1.1);
+}
+
+.preview-content {
+    display: grid;
+    grid-template-columns: 200px 1fr;
+    gap: 2rem;
+    align-items: center;
+}
+
+.media-container {
+    width: 200px;
+    height: 150px;
+    border-radius: 15px;
+    overflow: hidden;
+    background: rgba(0, 0, 0, 0.3);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.media-container img,
+.media-container video {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.file-details {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    margin-bottom: 1rem;
+}
+
+.file-details i {
+    font-size: 2rem;
+    color: #f093fb;
+}
+
+.file-name {
+    color: white;
+    font-weight: 600;
+    margin: 0;
+}
+
+.file-size {
+    color: rgba(255, 255, 255, 0.6);
+    margin: 0;
+    font-size: 0.9rem;
+}
+
+.file-status {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    color: #28a745;
+    font-weight: 500;
+}
+
+/* Analyze Button */
+.analyze-btn {
+    width: 100%;
+    background: linear-gradient(45deg, #f093fb, #f5576c);
+    border: none;
+    padding: 1.5rem;
+    border-radius: 20px;
+    cursor: pointer;
+    position: relative;
+    overflow: hidden;
+    margin-top: 2rem;
+    transition: all 0.3s ease;
+}
+
+.analyze-btn:disabled {
+    background: rgba(255, 255, 255, 0.1);
+    cursor: not-allowed;
+}
+
+.analyze-btn:not(:disabled):hover {
+    transform: translateY(-3px);
+    box-shadow: 0 20px 40px rgba(240, 147, 251, 0.4);
+}
+
+.btn-content {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 1rem;
+    color: white;
+    font-size: 1.2rem;
+    font-weight: 600;
+    position: relative;
+    z-index: 2;
+}
+
+.btn-glow {
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.2), transparent);
+    transition: left 0.5s;
+}
+
+.analyze-btn:hover .btn-glow {
+    left: 100%;
+}
+
+/* Loading Section */
+.loading-section {
+    max-width: 600px;
+    margin: 4rem auto;
+    padding: 0 2rem;
+}
+
+.loading-card {
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(15px);
+    border-radius: 25px;
+    padding: 3rem;
+    text-align: center;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.ai-animation {
+    margin-bottom: 2rem;
+}
+
+.neural-network {
+    position: relative;
+    width: 120px;
+    height: 80px;
+    margin: 0 auto;
+}
+
+.node {
+    width: 20px;
+    height: 20px;
+    background: linear-gradient(45deg, #f093fb, #f5576c);
+    border-radius: 50%;
+    position: absolute;
+    animation: nodeGlow 2s infinite alternate;
+}
+
+.node:nth-child(1) {
+    top: 0;
+    left: 0;
+}
+
+.node:nth-child(2) {
+    top: 30px;
+    left: 50px;
+    animation-delay: 0.5s;
+}
+
+.node:nth-child(3) {
+    top: 60px;
+    right: 0;
+    animation-delay: 1s;
+}
+
+@keyframes nodeGlow {
+    0% {
+        box-shadow: 0 0 10px rgba(240, 147, 251, 0.5);
+        transform: scale(1);
+    }
+    100% {
+        box-shadow: 0 0 20px rgba(240, 147, 251, 0.8);
+        transform: scale(1.2);
+    }
+}
+
+.loading-card h3 {
+    color: white;
+    font-size: 1.8rem;
+    margin-bottom: 1rem;
+}
+
+.loading-card p {
+    color: rgba(255, 255, 255, 0.7);
+    margin-bottom: 2rem;
+}
+
+.progress-container {
+    margin-top: 2rem;
+}
+
+.progress-bar {
+    width: 100%;
+    height: 8px;
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 10px;
+    overflow: hidden;
+    margin-bottom: 2rem;
+}
+
+.progress-fill {
+    height: 100%;
+    background: linear-gradient(45deg, #f093fb, #f5576c);
+    border-radius: 10px;
+    transition: width 0.3s ease;
+    width: 0%;
+}
+
+.progress-steps {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.step {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.5rem;
+    color: rgba(255, 255, 255, 0.5);
+    transition: all 0.3s ease;
+}
+
+.step.active {
+    color: #f093fb;
+}
+
+.step i {
+    font-size: 1.5rem;
+    padding: 0.8rem;
+    border: 2px solid currentColor;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.1);
+}
+
+.step.active i {
+    background: rgba(240, 147, 251, 0.2);
+}
+
+/* Results Section */
+.results-section {
+    max-width: 800px;
+    margin: 4rem auto;
+    padding: 0 2rem;
+}
+
+.result-card {
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(15px);
+    border-radius: 25px;
+    padding: 3rem;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.result-header {
+    display: grid;
+    grid-template-columns: 1fr auto;
+    gap: 2rem;
+    align-items: center;
+    margin-bottom: 2rem;
+}
+
+.result-badge {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    padding: 1rem 2rem;
+    border-radius: 20px;
+    font-size: 1.2rem;
+    font-weight: 600;
+}
+
+.result-badge.authentic {
+    background: rgba(40, 167, 69, 0.2);
+    color: #28a745;
+    border: 2px solid rgba(40, 167, 69, 0.3);
+}
+
+.result-badge.deepfake {
+    background: rgba(220, 53, 69, 0.2);
+    color: #dc3545;
+    border: 2px solid rgba(220, 53, 69, 0.3);
+}
+
+.confidence-display {
+    text-align: center;
+}
+
+.confidence-circle {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    background: conic-gradient(#f093fb 0deg, #f5576c 180deg, rgba(255, 255, 255, 0.1) 180deg);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 0.5rem;
+    position: relative;
+}
+
+.confidence-circle::before {
+    content: '';
+    position: absolute;
+    width: 70px;
+    height: 70px;
+    background: rgba(0, 0, 0, 0.8);
+    border-radius: 50%;
+}
+
+.confidence-value {
+    color: white;
+    font-size: 1.2rem;
+    font-weight: bold;
+    z-index: 2;
+    position: relative;
+}
+
+.confidence-display p {
+    color: rgba(255, 255, 255, 0.7);
+    margin: 0;
+}
+
+.result-content {
+    margin: 2rem 0;
+}
+
+.result-explanation h4 {
+    color: white;
+    margin-bottom: 1rem;
+}
+
+.result-explanation p {
+    color: rgba(255, 255, 255, 0.8);
+    line-height: 1.6;
+    margin-bottom: 2rem;
+}
+
+.result-metrics {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 1.5rem;
+}
+
+.metric-item {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    background: rgba(255, 255, 255, 0.05);
+    padding: 1.5rem;
+    border-radius: 15px;
+}
+
+.metric-item i {
+    font-size: 1.5rem;
+    color: #f093fb;
+}
+
+.metric-label {
+    display: block;
+    color: rgba(255, 255, 255, 0.6);
+    font-size: 0.9rem;
+}
+
+.metric-value {
+    display: block;
+    color: white;
+    font-weight: 600;
+}
+
+.result-actions {
+    display: flex;
+    gap: 1rem;
+    margin-top: 2rem;
+}
+
+.action-btn {
+    flex: 1;
+    padding: 1rem 2rem;
+    border: none;
+    border-radius: 15px;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.8rem;
+}
+
+.action-btn.primary {
+    background: linear-gradient(45deg, #f093fb, #f5576c);
+    color: white;
+}
+
+.action-btn.secondary {
+    background: rgba(255, 255, 255, 0.1);
+    color: white;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.action-btn:hover {
+    transform: translateY(-2px);
+}
+
+/* History Section */
+.history-section {
+    max-width: 1200px;
+    margin: 4rem auto;
+    padding: 0 2rem;
+}
+
+.history-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 2rem;
+}
+
+.history-header h2 {
+    color: white;
+    font-size: 2rem;
+}
+
+.clear-history {
+    background: rgba(220, 53, 69, 0.2);
+    color: #dc3545;
+    border: 1px solid rgba(220, 53, 69, 0.3);
+    padding: 0.8rem 1.5rem;
+    border-radius: 15px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.clear-history:hover {
+    background: rgba(220, 53, 69, 0.3);
+}
+
+.history-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
+    gap: 1.5rem;
+}
+
+.history-card {
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(10px);
+    border-radius: 20px;
+    padding: 1.5rem;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    transition: all 0.3s ease;
+}
+
+.history-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+}
+
+.history-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 1rem;
+}
+
+.history-header .file-info {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+.history-header .file-info i {
+    font-size: 1.5rem;
+    color: #f093fb;
+}
+
+.history-header .file-info h4 {
+    color: white;
+    margin: 0;
+    font-size: 1rem;
+}
+
+.history-header .file-info p {
+    color: rgba(255, 255, 255, 0.6);
+    margin: 0;
+    font-size: 0.8rem;
+}
+
+.history-header .result-badge {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 0.5rem 1rem;
+    border-radius: 15px;
+    font-size: 0.9rem;
+    font-weight: 600;
+}
+
+.history-header .result-badge.authentic {
+    background: rgba(40, 167, 69, 0.2);
+    color: #28a745;
+    border: 1px solid rgba(40, 167, 69, 0.3);
+}
+
+.history-header .result-badge.deepfake {
+    background: rgba(220, 53, 69, 0.2);
+    color: #dc3545;
+    border: 1px solid rgba(220, 53, 69, 0.3);
+}
+
+.history-metrics {
+    display: flex;
+    justify-content: space-between;
+    gap: 1rem;
+}
+
+.history-metrics .metric {
+    text-align: center;
+    flex: 1;
+}
+
+.history-metrics .metric span {
+    display: block;
+    color: rgba(255, 255, 255, 0.6);
+    font-size: 0.8rem;
+    margin-bottom: 0.25rem;
+}
+
+.history-metrics .metric strong {
+    color: white;
+    font-size: 1.1rem;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .hero-title {
+        font-size: 2.5rem;
+    }
+    
+    .upload-card {
+        padding: 2rem;
+    }
+    
+    .preview-content {
+        grid-template-columns: 1fr;
+        text-align: center;
+    }
+    
+    .result-header {
+        grid-template-columns: 1fr;
+        text-align: center;
+    }
+    
+    .result-actions {
+        flex-direction: column;
+    }
+    
+    .supported-formats {
+        grid-template-columns: 1fr;
+    }
+    
+    .user-menu span {
+        display: none;
+    }
+}
+
+#predict.html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Detection Studio - Deepfake Detector</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="predict-styles.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+    <div class="background-animation"></div>
+    
+    <header class="header">
+        <div class="logo">
+            <i class="fas fa-shield-alt"></i>
+            <span>AI Deepfake Detector</span>
+        </div>
+        <nav class="nav">
+            <a href="index.html" class="nav-link">Home</a>
+            <a href="about.html" class="nav-link">About</a>
+            <a href="#" class="nav-link active">Predict</a>
+            <div class="user-menu" id="userMenu">
+                <div class="user-avatar">
+                    <i class="fas fa-user"></i>
+                </div>
+                <span id="userName"></span>
+                <button onclick="logout()" class="logout-btn">
+                    <i class="fas fa-sign-out-alt"></i>
+                </button>
+            </div>
+        </nav>
+    </header>
+
+    <main class="predict-main">
+        <!-- Hero Section -->
+        <section class="predict-hero">
+            <div class="hero-content">
+                <div class="hero-badge">
+                    <i class="fas fa-robot"></i>
+                    <span>AI Detection Studio</span>
+                </div>
+                <h1 class="hero-title">
+                    <span class="gradient-text">Analyze</span> Your Media
+                </h1>
+                <p class="hero-subtitle">
+                    Upload images or videos to detect AI-generated content with 95% accuracy
+                </p>
+            </div>
+        </section>
+
+        <!-- Upload Section -->
+        <section class="upload-section">
+            <div class="upload-card">
+                <div class="upload-area" id="uploadArea">
+                    <div class="upload-visual">
+                        <div class="upload-icon-container">
+                            <i class="fas fa-cloud-upload-alt upload-icon"></i>
+                            <div class="upload-pulse"></div>
+                        </div>
+                        <div class="upload-text">
+                            <h3>Drop your file here</h3>
+                            <p>or click to browse from your device</p>
+                        </div>
+                    </div>
+                    
+                    <div class="supported-formats">
+                        <div class="format-item">
+                            <i class="fas fa-image"></i>
+                            <span>Images</span>
+                            <small>JPG, PNG, WEBP</small>
+                        </div>
+                        <div class="format-item">
+                            <i class="fas fa-video"></i>
+                            <span>Videos</span>
+                            <small>MP4, AVI, MOV</small>
+                        </div>
+                        <div class="format-item">
+                            <i class="fas fa-weight-hanging"></i>
+                            <span>Max Size</span>
+                            <small>50MB</small>
+                        </div>
+                    </div>
+                    
+                    <input type="file" id="fileInput" accept="image/*,video/*" hidden>
+                    <button class="browse-btn" onclick="document.getElementById('fileInput').click()">
+                        <i class="fas fa-folder-open"></i>
+                        <span>Browse Files</span>
+                    </button>
+                </div>
+
+                <!-- File Preview -->
+                <div class="file-preview-card" id="filePreview" style="display: none;">
+                    <div class="preview-header">
+                        <h4>Selected File</h4>
+                        <button class="remove-file" onclick="removeFile()">
+                            <i class="fas fa-times"></i>
+                        </button>
+                    </div>
+                    <div class="preview-content">
+                        <div class="media-container">
+                            <img id="imagePreview" style="display: none;">
+                            <video id="videoPreview" controls style="display: none;"></video>
+                        </div>
+                        <div class="file-info">
+                            <div class="file-details">
+                                <i class="fas fa-file-alt"></i>
+                                <div>
+                                    <p class="file-name" id="fileName"></p>
+                                    <p class="file-size" id="fileSize"></p>
+                                </div>
+                            </div>
+                            <div class="file-status">
+                                <i class="fas fa-check-circle"></i>
+                                <span>Ready for analysis</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Analyze Button -->
+                <button class="analyze-btn" id="detectBtn" onclick="uploadFile()" disabled>
+                    <div class="btn-content">
+                        <i class="fas fa-brain"></i>
+                        <span>Analyze with AI</span>
+                    </div>
+                    <div class="btn-glow"></div>
+                </button>
+            </div>
+        </section>
+
+        <!-- Loading Section -->
+        <section class="loading-section" id="loading" style="display: none;">
+            <div class="loading-card">
+                <div class="ai-animation">
+                    <div class="neural-network">
+                        <div class="node"></div>
+                        <div class="node"></div>
+                        <div class="node"></div>
+                        <div class="connection"></div>
+                        <div class="connection"></div>
+                    </div>
+                </div>
+                <h3>AI Analysis in Progress</h3>
+                <p>Our neural networks are examining your media for deepfake patterns...</p>
+                <div class="progress-container">
+                    <div class="progress-bar">
+                        <div class="progress-fill" id="progressFill"></div>
+                    </div>
+                    <div class="progress-steps">
+                        <div class="step active">
+                            <i class="fas fa-upload"></i>
+                            <span>Upload</span>
+                        </div>
+                        <div class="step" id="step2">
+                            <i class="fas fa-search"></i>
+                            <span>Analyze</span>
+                        </div>
+                        <div class="step" id="step3">
+                            <i class="fas fa-chart-line"></i>
+                            <span>Results</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Results Section -->
+        <section class="results-section" id="resultContainer" style="display: none;">
+            <div class="result-card">
+                <div class="result-header">
+                    <div class="result-badge" id="resultBadge">
+                        <i class="result-icon" id="resultIcon"></i>
+                        <span id="resultTitle"></span>
+                    </div>
+                    <div class="confidence-display">
+                        <div class="confidence-circle" id="confidenceCircle">
+                            <span class="confidence-value" id="confidenceValue"></span>
+                        </div>
+                        <p>Confidence Score</p>
+                    </div>
+                </div>
+                
+                <div class="result-content">
+                    <div class="result-explanation">
+                        <h4>Analysis Summary</h4>
+                        <p id="resultDescription"></p>
+                    </div>
+                    
+                    <div class="result-metrics">
+                        <div class="metric-item">
+                            <i class="fas fa-file-alt"></i>
+                            <div>
+                                <span class="metric-label">File Type</span>
+                                <span class="metric-value" id="fileType"></span>
+                            </div>
+                        </div>
+                        <div class="metric-item">
+                            <i class="fas fa-clock"></i>
+                            <div>
+                                <span class="metric-label">Analysis Time</span>
+                                <span class="metric-value" id="analysisTime"></span>
+                            </div>
+                        </div>
+                        <div class="metric-item">
+                            <i class="fas fa-microchip"></i>
+                            <div>
+                                <span class="metric-label">Model Version</span>
+                                <span class="metric-value">v2.1.0</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="result-actions">
+                    <button class="action-btn secondary" onclick="downloadReport()">
+                        <i class="fas fa-download"></i>
+                        <span>Download Report</span>
+                    </button>
+                    <button class="action-btn primary" onclick="resetAnalysis()">
+                        <i class="fas fa-redo"></i>
+                        <span>Analyze Another</span>
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- History Section -->
+        <section class="history-section" id="historySection" style="display: none;">
+            <div class="history-header">
+                <h2>Analysis History</h2>
+                <button class="clear-history" onclick="clearHistory()">
+                    <i class="fas fa-trash"></i>
+                    Clear All
+                </button>
+            </div>
+            <div class="history-grid" id="historyList"></div>
+        </section>
+    </main>
+
+    <script>
+        // Check authentication on page load
+        window.addEventListener('DOMContentLoaded', function() {
+            const isLoggedIn = localStorage.getItem('isLoggedIn');
+            if (isLoggedIn !== 'true') {
+                window.location.href = 'login.html';
+                return;
+            }
+            
+            // Show user info
+            const userName = localStorage.getItem('userName');
+            if (userName) {
+                document.getElementById('userName').textContent = userName;
+                document.getElementById('userMenu').style.display = 'flex';
+            }
+        });
+
+        function logout() {
+            localStorage.removeItem('isLoggedIn');
+            localStorage.removeItem('userEmail');
+            localStorage.removeItem('userName');
+            window.location.href = 'index.html';
+        }
+
+        function downloadReport() {
+            // Placeholder for download functionality
+            alert('Report download feature coming soon!');
+        }
+
+        function clearHistory() {
+            // Placeholder for clear history functionality
+            alert('History cleared!');
+        }
+    </script>
+    <script src="predict.js"></script>
+</body>
+</html>
+
+#predict.js
+console.log("AI Deepfake Detector - Prediction Page loaded!");
+
+let selectedFile = null;
+let analysisStartTime = null;
+let isProcessingFile = false;
+
+// Check authentication status and initialize
+document.addEventListener('DOMContentLoaded', function() {
+    initializeUpload();
+    loadHistory(); // Enable history loading
+});
+
+function initializeUpload() {
+    const uploadArea = document.getElementById('uploadArea');
+    const fileInput = document.getElementById('fileInput');
+    
+    // Drag and drop handlers
+    uploadArea.addEventListener('dragover', handleDragOver);
+    uploadArea.addEventListener('dragleave', handleDragLeave);
+    uploadArea.addEventListener('drop', handleDrop);
+    
+    // Click handler only for specific areas
+    uploadArea.addEventListener('click', (e) => {
+        // Don't trigger file dialog if clicking on format items
+        if (e.target.closest('.format-item') || e.target.closest('.browse-btn')) {
+            return;
+        }
+        fileInput.click();
+    });
+    
+    // Prevent format items from triggering file dialog
+    const formatItems = document.querySelectorAll('.format-item');
+    formatItems.forEach(item => {
+        item.addEventListener('click', (e) => {
+            e.stopPropagation();
+            e.preventDefault();
+        });
+    });
+    
+    // File input handler
+    fileInput.addEventListener('change', handleFileSelect);
+}
+
+function handleDragOver(e) {
+    e.preventDefault();
+    e.stopPropagation();
+    document.getElementById('uploadArea').classList.add('dragover');
+}
+
+function handleDragLeave(e) {
+    e.preventDefault();
+    e.stopPropagation();
+    document.getElementById('uploadArea').classList.remove('dragover');
+}
+
+function handleDrop(e) {
+    e.preventDefault();
+    e.stopPropagation();
+    document.getElementById('uploadArea').classList.remove('dragover');
+    
+    const files = e.dataTransfer.files;
+    if (files.length > 0) {
+        handleFile(files[0]);
+    }
+}
+
+function handleFileSelect(e) {
+    if (isProcessingFile) return;
+    
+    const file = e.target.files[0];
+    if (file) {
+        isProcessingFile = true;
+        handleFile(file);
+        setTimeout(() => { isProcessingFile = false; }, 1000);
+    }
+}
+
+function handleFile(file) {
+    console.log('File selected:', file.name, file.type, file.size);
+    
+    // Validate file size (50MB limit)
+    if (file.size > 50 * 1024 * 1024) {
+        alert('File size must be less than 50MB');
+        return;
+    }
+    
+    // Validate file type
+    const validTypes = ['image/jpeg', 'image/jpg', 'image/png', 'image/webp', 'video/mp4', 'video/avi', 'video/mov'];
+    if (!validTypes.includes(file.type)) {
+        alert('Please select a valid image (JPG, PNG, WEBP) or video (MP4, AVI, MOV) file.');
+        return;
+    }
+    
+    selectedFile = file;
+    showFilePreview(file);
+    
+    // Enable analyze button
+    const detectBtn = document.getElementById('detectBtn');
+    detectBtn.disabled = false;
+    
+    // Hide upload area and show preview
+    document.getElementById('uploadArea').style.display = 'none';
+    document.getElementById('filePreview').style.display = 'block';
+}
+
+function showFilePreview(file) {
+    const fileName = document.getElementById('fileName');
+    const fileSize = document.getElementById('fileSize');
+    const imagePreview = document.getElementById('imagePreview');
+    const videoPreview = document.getElementById('videoPreview');
+    
+    fileName.textContent = file.name;
+    fileSize.textContent = `${(file.size / 1024 / 1024).toFixed(2)} MB`;
+    
+    const fileURL = URL.createObjectURL(file);
+    
+    if (file.type.startsWith('image/')) {
+        imagePreview.src = fileURL;
+        imagePreview.style.display = 'block';
+        videoPreview.style.display = 'none';
+    } else if (file.type.startsWith('video/')) {
+        videoPreview.src = fileURL;
+        videoPreview.style.display = 'block';
+        imagePreview.style.display = 'none';
+    }
+}
+
+function removeFile() {
+    selectedFile = null;
+    document.getElementById('uploadArea').style.display = 'block';
+    document.getElementById('filePreview').style.display = 'none';
+    document.getElementById('detectBtn').disabled = true;
+    document.getElementById('fileInput').value = '';
+    document.getElementById('imagePreview').src = '';
+    document.getElementById('videoPreview').src = '';
+    document.getElementById('resultContainer').style.display = 'none';
+    document.getElementById('loading').style.display = 'none';
+}
+
+async function uploadFile() {
+    if (!selectedFile) {
+        alert("Please select a file first!");
+        return;
+    }
+
+    const userId = localStorage.getItem('userId');
+    if (!userId) {
+        alert("Please login first!");
+        window.location.href = 'login.html';
+        return;
+    }
+
+    analysisStartTime = Date.now();
+    
+    // Show loading section
+    document.getElementById('loading').style.display = 'block';
+    document.getElementById('resultContainer').style.display = 'none';
+    
+    // Animate progress steps
+    animateProgressSteps();
+    animateProgress();
+
+    const formData = new FormData();
+    formData.append("file", selectedFile);
+    formData.append("user_id", userId);
+
+    try {
+        const response = await fetch(`http://127.0.0.1:5001/predict?t=${Date.now()}`, {
+            method: "POST",
+            body: formData,
+            cache: 'no-cache'
+        });
+
+        const data = await response.json();
+        console.log("=== FRONTEND RECEIVED ===");
+        console.log("Response:", data);
+        console.log("Result:", data.result);
+        console.log("Confidence:", data.confidence);
+        console.log("=========================");
+
+        // Hide loading and show results
+        setTimeout(() => {
+            document.getElementById('loading').style.display = 'none';
+            showResults(data);
+            loadHistory(); // Reload history after prediction
+        }, 1000);
+
+    } catch (err) {
+        console.error(err);
+        document.getElementById('loading').style.display = 'none';
+        alert("Server error! Please make sure the backend is running on http://127.0.0.1:5001");
+    }
+}
+
+function animateProgressSteps() {
+    const steps = ['step2', 'step3'];
+    let currentStep = 0;
+    
+    const stepInterval = setInterval(() => {
+        if (currentStep < steps.length) {
+            document.getElementById(steps[currentStep]).classList.add('active');
+            currentStep++;
+        } else {
+            clearInterval(stepInterval);
+        }
+    }, 1500);
+}
+
+function animateProgress() {
+    const progressFill = document.getElementById('progressFill');
+    let width = 0;
+    const interval = setInterval(() => {
+        width += Math.random() * 15;
+        if (width >= 90) {
+            width = 90;
+            clearInterval(interval);
+        }
+        progressFill.style.width = width + '%';
+    }, 200);
+}
+
+function showResults(data) {
+    console.log("=== SHOW RESULTS CALLED ===");
+    console.log("Data received:", data);
+    
+    const analysisTime = ((Date.now() - analysisStartTime) / 1000).toFixed(1);
+    
+    const resultContainer = document.getElementById('resultContainer');
+    const resultBadge = document.getElementById('resultBadge');
+    const resultIcon = document.getElementById('resultIcon');
+    const resultTitle = document.getElementById('resultTitle');
+    const confidenceValue = document.getElementById('confidenceValue');
+    const confidenceCircle = document.getElementById('confidenceCircle');
+    const resultDescription = document.getElementById('resultDescription');
+    const fileType = document.getElementById('fileType');
+    const analysisTimeElement = document.getElementById('analysisTime');
+    
+    // Complete progress bar
+    document.getElementById('progressFill').style.width = '100%';
+    
+    let confidence = 0;
+    if (data.confidence !== undefined && data.confidence !== null && !isNaN(data.confidence)) {
+        // Backend already sends correct confidence values
+        confidence = Math.min(100, Math.max(0, data.confidence * 100));
+    } else {
+        console.error('Invalid confidence value:', data.confidence);
+        confidence = 0;
+    }
+    
+    if (data.result === "REAL") {
+        resultBadge.className = 'result-badge authentic';
+        resultIcon.className = 'result-icon fas fa-check-circle';
+        resultTitle.textContent = 'Authentic Content';
+        resultDescription.textContent = 'Our AI analysis indicates this appears to be genuine, unmodified content with no signs of artificial generation or manipulation.';
+        
+        // Update confidence circle for authentic content
+        const angle = (confidence / 100) * 360;
+        confidenceCircle.style.background = `conic-gradient(#28a745 0deg, #28a745 ${angle}deg, rgba(255, 255, 255, 0.1) ${angle}deg)`;
+    } else {
+        resultBadge.className = 'result-badge deepfake';
+        resultIcon.className = 'result-icon fas fa-exclamation-triangle';
+        resultTitle.textContent = 'Deepfake Detected';
+        resultDescription.textContent = 'Our AI analysis has detected signs of artificial generation or manipulation in this content. This appears to be a deepfake or AI-generated media.';
+        
+        // Update confidence circle for deepfake content
+        const angle = (confidence / 100) * 360;
+        confidenceCircle.style.background = `conic-gradient(#dc3545 0deg, #dc3545 ${angle}deg, rgba(255, 255, 255, 0.1) ${angle}deg)`;
+    }
+    
+    confidenceValue.textContent = confidence.toFixed(1) + '%';
+    fileType.textContent = selectedFile.type.split('/')[1].toUpperCase();
+    analysisTimeElement.textContent = analysisTime + 's';
+    
+    resultContainer.style.display = 'block';
+    resultContainer.scrollIntoView({ behavior: 'smooth' });
+}
+
+// Remove saveToHistory function as it's now handled by the backend
+
+async function loadHistory() {
+    const userId = localStorage.getItem('userId');
+    if (!userId || localStorage.getItem('isLoggedIn') !== 'true') {
+        document.getElementById('historySection').style.display = 'none';
+        return;
+    }
+    
+    try {
+        const response = await fetch(`http://127.0.0.1:5001/history/${userId}`);
+        const data = await response.json();
+        
+        if (!response.ok || !data.history || data.history.length === 0) {
+            document.getElementById('historySection').style.display = 'none';
+            return;
+        }
+        
+        document.getElementById('historySection').style.display = 'block';
+        const historyList = document.getElementById('historyList');
+        
+        historyList.innerHTML = data.history.map(entry => {
+            const confidence = entry.confidence * 100;
+            const resultClass = entry.result === 'REAL' ? 'authentic' : 'deepfake';
+            
+            return `
+                <div class="history-card">
+                    <div class="history-header">
+                        <div class="file-info">
+                            <i class="fas fa-${entry.fileType === 'image' ? 'image' : 'video'}"></i>
+                            <div>
+                                <h4>${entry.fileName}</h4>
+                                <p>${entry.timestamp}</p>
+                            </div>
+                        </div>
+                        <div class="result-badge ${resultClass}">
+                            <i class="fas fa-${entry.result === 'REAL' ? 'check-circle' : 'exclamation-triangle'}"></i>
+                            <span>${entry.result === 'REAL' ? 'Authentic' : 'Deepfake'}</span>
+                        </div>
+                    </div>
+                    <div class="history-metrics">
+                        <div class="metric">
+                            <span>Confidence</span>
+                            <strong>${confidence.toFixed(1)}%</strong>
+                        </div>
+                    </div>
+                </div>
+            `;
+        }).join('');
+        
+    } catch (error) {
+        console.error('Error loading history:', error);
+        document.getElementById('historySection').style.display = 'none';
+    }
+}
+
+function resetAnalysis() {
+    removeFile();
+    document.getElementById('progressFill').style.width = '0%';
+    
+    // Reset progress steps
+    document.getElementById('step2').classList.remove('active');
+    document.getElementById('step3').classList.remove('active');
+    
+    // Scroll back to upload area
+    document.querySelector('.upload-section').scrollIntoView({ behavior: 'smooth' });
+}
+
+async function clearHistory() {
+    const userId = localStorage.getItem('userId');
+    if (!userId) return;
+    
+    if (!confirm('Are you sure you want to clear all analysis history? This action cannot be undone.')) {
+        return;
+    }
+    
+    try {
+        const response = await fetch(`http://127.0.0.1:5001/clear-history/${userId}`, {
+            method: 'DELETE'
+        });
+        
+        if (response.ok) {
+            document.getElementById('historySection').style.display = 'none';
+            alert('History cleared successfully!');
+        } else {
+            alert('Failed to clear history. Please try again.');
+        }
+    } catch (error) {
+        console.error('Error clearing history:', error);
+        alert('Error clearing history. Please try again.');
+    }
+}
+
+#register.html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register - AI Deepfake Detector</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="auth-styles.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+    <div class="background-animation"></div>
+    
+    <header class="header">
+        <div class="logo">
+            <i class="fas fa-shield-alt"></i>
+            <span>AI Deepfake Detector</span>
+        </div>
+        <nav class="nav">
+            <a href="index.html" class="nav-link">Home</a>
+            <a href="about.html" class="nav-link">About</a>
+            <a href="login.html" class="nav-link">Login</a>
+        </nav>
+    </header>
+
+    <main class="auth-container">
+        <div class="auth-card">
+            <div class="auth-header">
+                <i class="fas fa-user-plus"></i>
+                <h2>Create Account</h2>
+                <p>Join us to access advanced deepfake detection</p>
+            </div>
+            
+            <form class="auth-form" id="registerForm">
+                <div class="form-group">
+                    <label for="fullName">Full Name</label>
+                    <div class="input-group">
+                        <i class="fas fa-user"></i>
+                        <input type="text" id="fullName" name="fullName" required placeholder="Enter your full name">
+                    </div>
+                </div>
+                
+                <div class="form-group">
+                    <label for="email">Email Address</label>
+                    <div class="input-group">
+                        <i class="fas fa-envelope"></i>
+                        <input type="email" id="email" name="email" required placeholder="Enter your email">
+                    </div>
+                </div>
+                
+                <div class="form-group">
+                    <label for="password">Password</label>
+                    <div class="input-group">
+                        <i class="fas fa-lock"></i>
+                        <input type="password" id="password" name="password" required placeholder="Create a password">
+                        <button type="button" class="toggle-password" onclick="togglePassword('password', 'toggleIcon1')">
+                            <i class="fas fa-eye" id="toggleIcon1"></i>
+                        </button>
+                    </div>
+                    <div class="password-strength" id="passwordStrength"></div>
+                </div>
+                
+                <div class="form-group">
+                    <label for="confirmPassword">Confirm Password</label>
+                    <div class="input-group">
+                        <i class="fas fa-lock"></i>
+                        <input type="password" id="confirmPassword" name="confirmPassword" required placeholder="Confirm your password">
+                        <button type="button" class="toggle-password" onclick="togglePassword('confirmPassword', 'toggleIcon2')">
+                            <i class="fas fa-eye" id="toggleIcon2"></i>
+                        </button>
+                    </div>
+                </div>
+                
+                <div class="form-options">
+                    <label class="checkbox-container">
+                        <input type="checkbox" id="terms" required>
+                        <span class="checkmark"></span>
+                        I agree to the <a href="#">Terms of Service</a> and <a href="#">Privacy Policy</a>
+                    </label>
+                </div>
+                
+                <button type="submit" class="auth-btn">
+                    <i class="fas fa-user-plus"></i>
+                    Create Account
+                </button>
+            </form>
+            
+            <div class="auth-footer">
+                <p>Already have an account? <a href="login.html">Sign in here</a></p>
+            </div>
+        </div>
+    </main>
+
+    <script>
+        function togglePassword(inputId, iconId) {
+            const passwordInput = document.getElementById(inputId);
+            const toggleIcon = document.getElementById(iconId);
+            
+            if (passwordInput.type === 'password') {
+                passwordInput.type = 'text';
+                toggleIcon.className = 'fas fa-eye-slash';
+            } else {
+                passwordInput.type = 'password';
+                toggleIcon.className = 'fas fa-eye';
+            }
+        }
+
+        function checkPasswordStrength(password) {
+            const strengthIndicator = document.getElementById('passwordStrength');
+            let strength = 0;
+            let feedback = '';
+
+            if (password.length >= 8) strength++;
+            if (/[A-Z]/.test(password)) strength++;
+            if (/[a-z]/.test(password)) strength++;
+            if (/[0-9]/.test(password)) strength++;
+            if (/[^A-Za-z0-9]/.test(password)) strength++;
+
+            switch (strength) {
+                case 0:
+                case 1:
+                    feedback = 'Weak';
+                    strengthIndicator.className = 'password-strength weak';
+                    break;
+                case 2:
+                case 3:
+                    feedback = 'Medium';
+                    strengthIndicator.className = 'password-strength medium';
+                    break;
+                case 4:
+                case 5:
+                    feedback = 'Strong';
+                    strengthIndicator.className = 'password-strength strong';
+                    break;
+            }
+
+            strengthIndicator.textContent = password ? `Password strength: ${feedback}` : '';
+        }
+
+        document.getElementById('password').addEventListener('input', function() {
+            checkPasswordStrength(this.value);
+        });
+
+        document.addEventListener('DOMContentLoaded', function() {
+            document.getElementById('registerForm').addEventListener('submit', async function(e) {
+                e.preventDefault();
+                
+                const fullName = document.getElementById('fullName').value.trim();
+                const email = document.getElementById('email').value.trim();
+                const password = document.getElementById('password').value;
+                const confirmPassword = document.getElementById('confirmPassword').value;
+                const terms = document.getElementById('terms').checked;
+                
+                if (!fullName || !email || !password || !confirmPassword) {
+                    alert('Please fill in all fields');
+                    return;
+                }
+                
+                if (!terms) {
+                    alert('Please accept the terms and conditions');
+                    return;
+                }
+                
+                if (password !== confirmPassword) {
+                    alert('Passwords do not match');
+                    return;
+                }
+                
+                if (password.length < 6) {
+                    alert('Password must be at least 6 characters long');
+                    return;
+                }
+                
+                try {
+                    const response = await fetch('http://127.0.0.1:5001/register', {
+                        method: 'POST',
+                        headers: {
+                            'Content-Type': 'application/json'
+                        },
+                        body: JSON.stringify({
+                            fullName: fullName,
+                            email: email,
+                            password: password
+                        })
+                    });
+                    
+                    const data = await response.json();
+                    
+                    if (response.ok) {
+                        alert('Account created successfully! Please login with your credentials.');
+                        window.location.href = 'login.html';
+                    } else {
+                        alert(data.error || 'Registration failed');
+                    }
+                } catch (error) {
+                    alert('Server error. Please make sure the backend is running.');
+                }
+            });
+        });
+    </script>
+</body>
+</html>
+
+#results-styles.css
+/* Results Understanding Section */
+.results-section {
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(10px);
+    border-radius: 20px;
+    padding: 3rem;
+    margin-bottom: 3rem;
+    color: white;
+}
+
+.results-section h2 {
+    text-align: center;
+    font-size: 2.5rem;
+    margin-bottom: 2rem;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+}
+
+.results-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2rem;
+    margin-bottom: 3rem;
+}
+
+.result-card {
+    background: rgba(255, 255, 255, 0.15);
+    border-radius: 15px;
+    padding: 2rem;
+    text-align: center;
+    transition: all 0.3s ease;
+    border: 2px solid transparent;
+}
+
+.result-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.2);
+}
+
+.result-card.authentic {
+    border-color: #28a745;
+}
+
+.result-card.deepfake {
+    border-color: #dc3545;
+}
+
+.result-card.uncertain {
+    border-color: #ffc107;
+}
+
+.result-card .result-icon {
+    font-size: 3rem;
+    margin-bottom: 1rem;
+}
+
+.result-card.authentic .result-icon {
+    color: #28a745;
+}
+
+.result-card.deepfake .result-icon {
+    color: #dc3545;
+}
+
+.result-card.uncertain .result-icon {
+    color: #ffc107;
+}
+
+.result-card h3 {
+    margin-bottom: 1rem;
+    font-size: 1.5rem;
+}
+
+.confidence-example {
+    background: rgba(0, 0, 0, 0.3);
+    padding: 0.5rem 1rem;
+    border-radius: 20px;
+    font-weight: bold;
+    margin-bottom: 1rem;
+    display: inline-block;
+}
+
+.result-card ul {
+    text-align: left;
+    margin-top: 1rem;
+    padding-left: 1rem;
+}
+
+.result-card li {
+    margin-bottom: 0.5rem;
+    opacity: 0.9;
+}
+
+.interpretation-guide {
+    background: rgba(0, 0, 0, 0.2);
+    border-radius: 15px;
+    padding: 2rem;
+    text-align: center;
+}
+
+.interpretation-guide h3 {
+    margin-bottom: 1.5rem;
+    font-size: 1.8rem;
+}
+
+.confidence-bars {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+.confidence-bar {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+.bar {
+    height: 20px;
+    border-radius: 10px;
+    min-width: 100px;
+    position: relative;
+}
+
+.bar.high {
+    background: linear-gradient(45deg, #28a745, #20c997);
+    width: 100%;
+}
+
+.bar.medium-high {
+    background: linear-gradient(45deg, #28a745, #ffc107);
+    width: 85%;
+}
+
+.bar.medium {
+    background: linear-gradient(45deg, #ffc107, #fd7e14);
+    width: 70%;
+}
+
+.bar.low {
+    background: linear-gradient(45deg, #fd7e14, #dc3545);
+    width: 55%;
+}
+
+.confidence-bar span {
+    font-size: 0.9rem;
+    opacity: 0.9;
+}
+
+@media (max-width: 768px) {
+    .results-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .confidence-bar {
+        flex-direction: column;
+        text-align: center;
+        gap: 0.5rem;
+    }
+}
+
+#script.js
+console.log("Enhanced AI Deepfake Detector loaded!");
+
+let selectedFile = null;
+
+// Initialize drag and drop functionality
+document.addEventListener('DOMContentLoaded', function() {
+    const uploadArea = document.getElementById('uploadArea');
+    const fileInput = document.getElementById('fileInput');
+    
+    // Drag and drop events
+    uploadArea.addEventListener('dragover', handleDragOver);
+    uploadArea.addEventListener('dragleave', handleDragLeave);
+    uploadArea.addEventListener('drop', handleDrop);
+    
+    // File input change event
+    fileInput.addEventListener('change', handleFileSelect);
+});
+
+function handleDragOver(e) {
+    e.preventDefault();
+    e.stopPropagation();
+    document.getElementById('uploadArea').classList.add('dragover');
+}
+
+function handleDragLeave(e) {
+    e.preventDefault();
+    e.stopPropagation();
+    document.getElementById('uploadArea').classList.remove('dragover');
+}
+
+function handleDrop(e) {
+    e.preventDefault();
+    e.stopPropagation();
+    document.getElementById('uploadArea').classList.remove('dragover');
+    
+    const files = e.dataTransfer.files;
+    if (files.length > 0) {
+        handleFile(files[0]);
+    }
+}
+
+function handleFileSelect(e) {
+    const file = e.target.files[0];
+    if (file) {
+        handleFile(file);
+    }
+}
+
+function handleFile(file) {
+    selectedFile = file;
+    
+    // Validate file type
+    const validTypes = ['image/jpeg', 'image/jpg', 'image/png', 'video/mp4', 'video/avi', 'video/mov'];
+    if (!validTypes.includes(file.type)) {
+        alert('Please select a valid image (JPG, PNG) or video (MP4, AVI, MOV) file.');
+        return;
+    }
+    
+    // Show file preview
+    showFilePreview(file);
+    
+    // Enable detect button
+    document.getElementById('detectBtn').disabled = false;
+    
+    // Hide upload area and show preview
+    document.getElementById('uploadArea').style.display = 'none';
+    document.getElementById('filePreview').style.display = 'block';
+}
+
+function showFilePreview(file) {
+    const previewContent = document.querySelector('.preview-content');
+    const fileName = document.getElementById('fileName');
+    const fileSize = document.getElementById('fileSize');
+    const imagePreview = document.getElementById('imagePreview');
+    const videoPreview = document.getElementById('videoPreview');
+    
+    // Set file info
+    fileName.textContent = file.name;
+    fileSize.textContent = `Size: ${(file.size / 1024 / 1024).toFixed(2)} MB`;
+    
+    // Create file URL
+    const fileURL = URL.createObjectURL(file);
+    
+    // Show appropriate preview
+    if (file.type.startsWith('image/')) {
+        imagePreview.src = fileURL;
+        imagePreview.style.display = 'block';
+        videoPreview.style.display = 'none';
+    } else if (file.type.startsWith('video/')) {
+        videoPreview.src = fileURL;
+        videoPreview.style.display = 'block';
+        imagePreview.style.display = 'none';
+    }
+}
+
+function removeFile() {
+    selectedFile = null;
+    
+    // Reset UI
+    document.getElementById('uploadArea').style.display = 'block';
+    document.getElementById('filePreview').style.display = 'none';
+    document.getElementById('detectBtn').disabled = true;
+    document.getElementById('fileInput').value = '';
+    
+    // Clear previews
+    document.getElementById('imagePreview').src = '';
+    document.getElementById('videoPreview').src = '';
+    
+    // Hide results
+    document.getElementById('resultContainer').style.display = 'none';
+}
+
+async function uploadFile() {
+    if (!selectedFile) {
+        alert("Please select a file first!");
+        return;
+    }
+
+    // Show loading
+    document.getElementById('loading').style.display = 'block';
+    document.getElementById('detectBtn').style.display = 'none';
+    document.getElementById('resultContainer').style.display = 'none';
+
+    const formData = new FormData();
+    formData.append("file", selectedFile);
+
+    try {
+        const response = await fetch("http://127.0.0.1:5000/predict", {
+            method: "POST",
+            body: formData
+        });
+
+        const data = await response.json();
+        console.log("Response:", data);
+
+        // Hide loading
+        document.getElementById('loading').style.display = 'none';
+        
+        // Show results
+        showResults(data);
+
+    } catch (err) {
+        console.error(err);
+        document.getElementById('loading').style.display = 'none';
+        document.getElementById('detectBtn').style.display = 'flex';
+        alert("Server error! Please make sure the backend is running.");
+    }
+}
+
+function showResults(data) {
+    const resultContainer = document.getElementById('resultContainer');
+    const resultIcon = document.getElementById('resultIcon');
+    const resultTitle = document.getElementById('resultTitle');
+    const confidenceFill = document.getElementById('confidenceFill');
+    const confidenceText = document.getElementById('confidenceText');
+    const resultDescription = document.getElementById('resultDescription');
+    
+    // Calculate confidence percentage
+    let confidence;
+    if (data.result === "Fake") {
+        confidence = data.confidence * 100;
+    } else {
+        confidence = (1 - data.confidence) * 100;
+    }
+    
+    // Set result styling
+    if (data.result === "Real") {
+        resultIcon.className = 'result-icon real fas fa-check-circle';
+        resultTitle.textContent = 'Authentic Content';
+        confidenceFill.className = 'confidence-fill real';
+        resultDescription.textContent = 'This appears to be genuine, unmodified content.';
+    } else {
+        resultIcon.className = 'result-icon fake fas fa-exclamation-triangle';
+        resultTitle.textContent = 'Deepfake Detected';
+        confidenceFill.className = 'confidence-fill fake';
+        resultDescription.textContent = 'This content appears to be AI-generated or manipulated.';
+    }
+    
+    // Animate confidence bar
+    setTimeout(() => {
+        confidenceFill.style.width = confidence + '%';
+        confidenceText.textContent = confidence.toFixed(1) + '%';
+    }, 100);
+    
+    // Show result container
+    resultContainer.style.display = 'block';
+    
+    // Scroll to results
+    resultContainer.scrollIntoView({ behavior: 'smooth' });
+}
+
+function resetAnalysis() {
+    // Reset all UI elements
+    removeFile();
+    document.getElementById('detectBtn').style.display = 'flex';
+    document.getElementById('loading').style.display = 'none';
+    document.getElementById('resultContainer').style.display = 'none';
+    
+    // Scroll back to upload area
+    document.getElementById('uploadArea').scrollIntoView({ behavior: 'smooth' });
+}
+
+// Smooth scrolling for navigation links
+document.querySelectorAll('.nav-link').forEach(link => {
+    link.addEventListener('click', function(e) {
+        e.preventDefault();
+        
+        // Remove active class from all links
+        document.querySelectorAll('.nav-link').forEach(l => l.classList.remove('active'));
+        
+        // Add active class to clicked link
+        this.classList.add('active');
+        
+        // Scroll to section (if sections exist)
+        const target = this.getAttribute('href');
+        if (target === '#home') {
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+    });
+});
+
+#simple-predict.js
+let selectedFile = null;
+
+document.addEventListener('DOMContentLoaded', function() {
+    const fileInput = document.getElementById('fileInput');
+    
+    fileInput.addEventListener('change', function(e) {
+        const file = e.target.files[0];
+        if (file) {
+            selectedFile = file;
+            showPreview(file);
+            document.getElementById('detectBtn').disabled = false;
+        }
+    });
+});
+
+function openFileDialog() {
+    document.getElementById('fileInput').click();
+}
+
+function showPreview(file) {
+    document.getElementById('uploadArea').style.display = 'none';
+    document.getElementById('filePreview').style.display = 'block';
+    
+    document.getElementById('fileName').textContent = file.name;
+    document.getElementById('fileSize').textContent = `Size: ${(file.size / 1024 / 1024).toFixed(2)} MB`;
+    
+    const fileURL = URL.createObjectURL(file);
+    
+    if (file.type.startsWith('image/')) {
+        document.getElementById('imagePreview').src = fileURL;
+        document.getElementById('imagePreview').style.display = 'block';
+        document.getElementById('videoPreview').style.display = 'none';
+    } else if (file.type.startsWith('video/')) {
+        document.getElementById('videoPreview').src = fileURL;
+        document.getElementById('videoPreview').style.display = 'block';
+        document.getElementById('imagePreview').style.display = 'none';
+    }
+}
+
+function removeFile() {
+    selectedFile = null;
+    document.getElementById('uploadArea').style.display = 'block';
+    document.getElementById('filePreview').style.display = 'none';
+    document.getElementById('detectBtn').disabled = true;
+    document.getElementById('fileInput').value = '';
+}
+
+async function uploadFile() {
+    if (!selectedFile) return;
+    
+    document.getElementById('loading').style.display = 'block';
+    document.getElementById('detectBtn').style.display = 'none';
+    
+    const formData = new FormData();
+    formData.append("file", selectedFile);
+    
+    try {
+        const response = await fetch("http://127.0.0.1:5000/predict", {
+            method: "POST",
+            body: formData
+        });
+        
+        const data = await response.json();
+        showResults(data);
+    } catch (err) {
+        alert("Server error!");
+        document.getElementById('loading').style.display = 'none';
+        document.getElementById('detectBtn').style.display = 'flex';
+    }
+}
+
+function showResults(data) {
+    document.getElementById('loading').style.display = 'none';
+    
+    let confidence = data.result === "Fake" ? data.confidence * 100 : (1 - data.confidence) * 100;
+    
+    document.getElementById('resultTitle').textContent = data.result === "Real" ? "Authentic Content" : "Deepfake Detected";
+    document.getElementById('confidenceText').textContent = confidence.toFixed(1) + '%';
+    document.getElementById('resultContainer').style.display = 'block';
+}
+
+function resetAnalysis() {
+    removeFile();
+    document.getElementById('detectBtn').style.display = 'flex';
+    document.getElementById('loading').style.display = 'none';
+    document.getElementById('resultContainer').style.display = 'none';
+}
+
+#style.css
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    min-height: 100vh;
+    position: relative;
+    overflow-x: hidden;
+}
+
+.background-animation {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(45deg, #667eea, #764ba2, #f093fb, #f5576c);
+    background-size: 400% 400%;
+    animation: gradientShift 15s ease infinite;
+    z-index: -1;
+}
+
+@keyframes gradientShift {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 2rem;
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(10px);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    color: white;
+    font-size: 1.5rem;
+    font-weight: bold;
+}
+
+.nav {
+    display: flex;
+    gap: 2rem;
+}
+
+.nav-link {
+    color: white;
+    text-decoration: none;
+    padding: 0.5rem 1rem;
+    border-radius: 20px;
+    transition: all 0.3s ease;
+}
+
+.nav-link:hover, .nav-link.active {
+    background: rgba(255, 255, 255, 0.2);
+}
+
+.main-content {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 2rem;
+}
+
+.hero-section {
+    text-align: center;
+    margin-bottom: 3rem;
+    color: white;
+}
+
+.hero-title {
+    font-size: 3rem;
+    margin-bottom: 1rem;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+}
+
+.hero-subtitle {
+    font-size: 1.2rem;
+    opacity: 0.9;
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+.upload-container {
+    background: rgba(255, 255, 255, 0.95);
+    border-radius: 20px;
+    padding: 2rem;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+    backdrop-filter: blur(10px);
+    margin-bottom: 3rem;
+}
+
+.upload-area {
+    border: 3px dashed #667eea;
+    border-radius: 15px;
+    padding: 3rem;
+    text-align: center;
+    transition: all 0.3s ease;
+    cursor: pointer;
+}
+
+.upload-area:hover {
+    border-color: #764ba2;
+    background: rgba(102, 126, 234, 0.05);
+}
+
+.upload-area.dragover {
+    border-color: #f5576c;
+    background: rgba(245, 87, 108, 0.1);
+}
+
+.upload-icon {
+    font-size: 4rem;
+    color: #667eea;
+    margin-bottom: 1rem;
+}
+
+.upload-area h3 {
+    color: #333;
+    margin-bottom: 0.5rem;
+    font-size: 1.5rem;
+}
+
+.upload-area p {
+    color: #666;
+    margin-bottom: 1.5rem;
+}
+
+.browse-btn {
+    background: linear-gradient(45deg, #667eea, #764ba2);
+    color: white;
+    border: none;
+    padding: 1rem 2rem;
+    border-radius: 25px;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.browse-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 10px 20px rgba(102, 126, 234, 0.3);
+}
+
+.file-preview {
+    background: #f8f9fa;
+    border-radius: 15px;
+    padding: 1.5rem;
+    margin: 1.5rem 0;
+    position: relative;
+}
+
+.preview-content {
+    text-align: center;
+    margin-bottom: 1rem;
+}
+
+.preview-content img, .preview-content video {
+    max-width: 100%;
+    max-height: 300px;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+
+.file-info {
+    text-align: center;
+    color: #666;
+}
+
+.remove-file {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    background: #ff4757;
+    color: white;
+    border: none;
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.detect-btn {
+    background: linear-gradient(45deg, #f093fb, #f5576c);
+    color: white;
+    border: none;
+    padding: 1.2rem 3rem;
+    border-radius: 30px;
+    font-size: 1.1rem;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    margin: 2rem auto;
+    min-width: 200px;
+}
+
+.detect-btn:hover:not(:disabled) {
+    transform: translateY(-3px);
+    box-shadow: 0 15px 30px rgba(245, 87, 108, 0.4);
+}
+
+.detect-btn:disabled {
+    background: #ccc;
+    cursor: not-allowed;
+    transform: none;
+    box-shadow: none;
+}
+
+.loading {
+    text-align: center;
+    padding: 2rem;
+}
+
+.spinner {
+    width: 50px;
+    height: 50px;
+    border: 5px solid #f3f3f3;
+    border-top: 5px solid #667eea;
+    border-radius: 50%;
+    animation: spin 1s linear infinite;
+    margin: 0 auto 1rem;
+}
+
+@keyframes spin {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
+}
+
+.result-container {
+    background: linear-gradient(135deg, #f8f9fa, #e9ecef);
+    border-radius: 15px;
+    padding: 2rem;
+    text-align: center;
+    margin-top: 2rem;
+}
+
+.result-header {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 1rem;
+    margin-bottom: 1.5rem;
+}
+
+.result-icon {
+    font-size: 3rem;
+}
+
+.result-icon.real {
+    color: #28a745;
+}
+
+.result-icon.fake {
+    color: #dc3545;
+}
+
+.confidence-bar {
+    background: #e9ecef;
+    height: 30px;
+    border-radius: 15px;
+    position: relative;
+    margin: 1rem 0;
+    overflow: hidden;
+}
+
+.confidence-fill {
+    height: 100%;
+    border-radius: 15px;
+    transition: width 1s ease;
+    position: relative;
+}
+
+.confidence-fill.real {
+    background: linear-gradient(45deg, #28a745, #20c997);
+}
+
+.confidence-fill.fake {
+    background: linear-gradient(45deg, #dc3545, #fd7e14);
+}
+
+.confidence-text {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    color: white;
+    font-weight: bold;
+    text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.5);
+}
+
+.result-description {
+    color: #666;
+    margin: 1rem 0;
+    font-size: 1.1rem;
+}
+
+.analyze-again {
+    background: linear-gradient(45deg, #667eea, #764ba2);
+    color: white;
+    border: none;
+    padding: 1rem 2rem;
+    border-radius: 25px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    margin-top: 1rem;
+}
+
+.analyze-again:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 10px 20px rgba(102, 126, 234, 0.3);
+}
+
+.features-section {
+    text-align: center;
+    color: white;
+    margin-bottom: 3rem;
+}
+
+.features-section h2 {
+    font-size: 2.5rem;
+    margin-bottom: 2rem;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+}
+
+.features-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2rem;
+    margin-top: 2rem;
+}
+
+.feature-card {
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(10px);
+    border-radius: 15px;
+    padding: 2rem;
+    text-align: center;
+    transition: all 0.3s ease;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.feature-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.2);
+}
+
+.feature-card i {
+    font-size: 3rem;
+    margin-bottom: 1rem;
+    color: #f093fb;
+}
+
+.feature-card h3 {
+    margin-bottom: 1rem;
+    font-size: 1.5rem;
+}
+
+.footer {
+    text-align: center;
+    padding: 2rem;
+    color: rgba(255, 255, 255, 0.8);
+    border-top: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+@media (max-width: 768px) {
+    .header {
+        flex-direction: column;
+        gap: 1rem;
+    }
+    
+    .hero-title {
+        font-size: 2rem;
+    }
+    
+    .main-content {
+        padding: 1rem;
+    }
+    
+    .upload-area {
+        padding: 2rem 1rem;
+    }
+    
+    .features-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+#usecases-styles.css
+/* Use Cases Section */
+.usecases-section {
+    max-width: 1200px;
+    margin: 4rem auto;
+    padding: 0 2rem;
+    text-align: center;
+}
+
+.usecases-section h2 {
+    font-size: 3rem;
+    color: white;
+    margin-bottom: 3rem;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+}
+
+.usecases-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+    gap: 2rem;
+    margin-top: 2rem;
+}
+
+.usecase-card {
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(15px);
+    border-radius: 20px;
+    padding: 2.5rem;
+    text-align: center;
+    transition: all 0.3s ease;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    color: white;
+}
+
+.usecase-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.3);
+    background: rgba(255, 255, 255, 0.15);
+}
+
+.usecase-icon {
+    width: 80px;
+    height: 80px;
+    background: linear-gradient(45deg, #f093fb, #f5576c);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 1.5rem;
+    font-size: 2rem;
+    color: white;
+}
+
+.usecase-card h3 {
+    font-size: 1.5rem;
+    margin-bottom: 1rem;
+    background: linear-gradient(45deg, #f093fb, #f5576c);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+.usecase-card p {
+    font-size: 1rem;
+    line-height: 1.6;
+    margin-bottom: 1.5rem;
+    opacity: 0.9;
+}
+
+.usecase-examples {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+    font-size: 0.9rem;
+    opacity: 0.8;
+}
+
+.usecase-examples span {
+    background: rgba(0, 0, 0, 0.2);
+    padding: 0.3rem 0.8rem;
+    border-radius: 15px;
+    display: inline-block;
+}
+
+@media (max-width: 768px) {
+    .usecases-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .usecase-card {
+        padding: 2rem;
+    }
+}

@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Detection Studio - Deepfake Detector</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="predict-styles.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+    <div class="background-animation"></div>
+    
+    <header class="header">
+        <div class="logo">
+            <i class="fas fa-shield-alt"></i>
+            <span>AI Deepfake Detector</span>
+        </div>
+        <nav class="nav">
+            <a href="index.html" class="nav-link">Home</a>
+            <a href="about.html" class="nav-link">About</a>
+            <a href="#" class="nav-link active">Predict</a>
+            <div class="user-menu" id="userMenu">
+                <div class="user-avatar">
+                    <i class="fas fa-user"></i>
+                </div>
+                <span id="userName"></span>
+                <button onclick="logout()" class="logout-btn">
+                    <i class="fas fa-sign-out-alt"></i>
+                </button>
+            </div>
+        </nav>
+    </header>
+
+    <main class="predict-main">
+        <!-- Hero Section -->
+        <section class="predict-hero">
+            <div class="hero-content">
+                <div class="hero-badge">
+                    <i class="fas fa-robot"></i>
+                    <span>AI Detection Studio</span>
+                </div>
+                <h1 class="hero-title">
+                    <span class="gradient-text">Analyze</span> Your Media
+                </h1>
+                <p class="hero-subtitle">
+                    Upload images or videos to detect AI-generated content with 95% accuracy
+                </p>
+            </div>
+        </section>
+
+        <!-- Upload Section -->
+        <section class="upload-section">
+            <div class="upload-card">
+                <div class="upload-area" id="uploadArea">
+                    <div class="upload-visual">
+                        <div class="upload-icon-container">
+                            <i class="fas fa-cloud-upload-alt upload-icon"></i>
+                            <div class="upload-pulse"></div>
+                        </div>
+                        <div class="upload-text">
+                            <h3>Drop your file here</h3>
+                            <p>or click to browse from your device</p>
+                        </div>
+                    </div>
+                    
+                    <div class="supported-formats">
+                        <div class="format-item">
+                            <i class="fas fa-image"></i>
+                            <span>Images</span>
+                            <small>JPG, PNG, WEBP</small>
+                        </div>
+                        <div class="format-item">
+                            <i class="fas fa-video"></i>
+                            <span>Videos</span>
+                            <small>MP4, AVI, MOV</small>
+                        </div>
+                        <div class="format-item">
+                            <i class="fas fa-weight-hanging"></i>
+                            <span>Max Size</span>
+                            <small>50MB</small>
+                        </div>
+                    </div>
+                    
+                    <input type="file" id="fileInput" accept="image/*,video/*" hidden>
+                    <button class="browse-btn" onclick="document.getElementById('fileInput').click()">
+                        <i class="fas fa-folder-open"></i>
+                        <span>Browse Files</span>
+                    </button>
+                </div>
+
+                <!-- File Preview -->
+                <div class="file-preview-card" id="filePreview" style="display: none;">
+                    <div class="preview-header">
+                        <h4>Selected File</h4>
+                        <button class="remove-file" onclick="removeFile()">
+                            <i class="fas fa-times"></i>
+                        </button>
+                    </div>
+                    <div class="preview-content">
+                        <div class="media-container">
+                            <img id="imagePreview" style="display: none;">
+                            <video id="videoPreview" controls style="display: none;"></video>
+                        </div>
+                        <div class="file-info">
+                            <div class="file-details">
+                                <i class="fas fa-file-alt"></i>
+                                <div>
+                                    <p class="file-name" id="fileName"></p>
+                                    <p class="file-size" id="fileSize"></p>
+                                </div>
+                            </div>
+                            <div class="file-status">
+                                <i class="fas fa-check-circle"></i>
+                                <span>Ready for analysis</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Analyze Button -->
+                <button class="analyze-btn" id="detectBtn" onclick="uploadFile()" disabled>
+                    <div class="btn-content">
+                        <i class="fas fa-brain"></i>
+                        <span>Analyze with AI</span>
+                    </div>
+                    <div class="btn-glow"></div>
+                </button>
+            </div>
+        </section>
+
+        <!-- Loading Section -->
+        <section class="loading-section" id="loading" style="display: none;">
+            <div class="loading-card">
+                <div class="ai-animation">
+                    <div class="neural-network">
+                        <div class="node"></div>
+                        <div class="node"></div>
+                        <div class="node"></div>
+                        <div class="connection"></div>
+                        <div class="connection"></div>
+                    </div>
+                </div>
+                <h3>AI Analysis in Progress</h3>
+                <p>Our neural networks are examining your media for deepfake patterns...</p>
+                <div class="progress-container">
+                    <div class="progress-bar">
+                        <div class="progress-fill" id="progressFill"></div>
+                    </div>
+                    <div class="progress-steps">
+                        <div class="step active">
+                            <i class="fas fa-upload"></i>
+                            <span>Upload</span>
+                        </div>
+                        <div class="step" id="step2">
+                            <i class="fas fa-search"></i>
+                            <span>Analyze</span>
+                        </div>
+                        <div class="step" id="step3">
+                            <i class="fas fa-chart-line"></i>
+                            <span>Results</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Results Section -->
+        <section class="results-section" id="resultContainer" style="display: none;">
+            <div class="result-card">
+                <div class="result-header">
+                    <div class="result-badge" id="resultBadge">
+                        <i class="result-icon" id="resultIcon"></i>
+                        <span id="resultTitle"></span>
+                    </div>
+                    <div class="confidence-display">
+                        <div class="confidence-circle" id="confidenceCircle">
+                            <span class="confidence-value" id="confidenceValue"></span>
+                        </div>
+                        <p>Confidence Score</p>
+                    </div>
+                </div>
+                
+                <div class="result-content">
+                    <div class="result-explanation">
+                        <h4>Analysis Summary</h4>
+                        <p id="resultDescription"></p>
+                    </div>
+                    
+                    <div class="result-metrics">
+                        <div class="metric-item">
+                            <i class="fas fa-file-alt"></i>
+                            <div>
+                                <span class="metric-label">File Type</span>
+                                <span class="metric-value" id="fileType"></span>
+                            </div>
+                        </div>
+                        <div class="metric-item">
+                            <i class="fas fa-clock"></i>
+                            <div>
+                                <span class="metric-label">Analysis Time</span>
+                                <span class="metric-value" id="analysisTime"></span>
+                            </div>
+                        </div>
+                        <div class="metric-item">
+                            <i class="fas fa-microchip"></i>
+                            <div>
+                                <span class="metric-label">Model Version</span>
+                                <span class="metric-value">v2.1.0</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="result-actions">
+                    <button class="action-btn secondary" onclick="downloadReport()">
+                        <i class="fas fa-download"></i>
+                        <span>Download Report</span>
+                    </button>
+                    <button class="action-btn primary" onclick="resetAnalysis()">
+                        <i class="fas fa-redo"></i>
+                        <span>Analyze Another</span>
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- History Section -->
+        <section class="history-section" id="historySection" style="display: none;">
+            <div class="history-header">
+                <h2>Analysis History</h2>
+                <button class="clear-all-btn" onclick="clearAllHistory()">
+                    <i class="fas fa-trash"></i>
+                    Clear All
+                </button>
+            </div>
+            <div class="history-grid" id="historyList">
+                <div class="no-history" id="noHistory">
+                    <i class="fas fa-history"></i>
+                    <p>No analysis history yet. Upload a file to get started!</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <script>
+        // Check authentication on page load
+        window.addEventListener('DOMContentLoaded', function() {
+            const isLoggedIn = localStorage.getItem('isLoggedIn');
+            if (isLoggedIn !== 'true') {
+                window.location.href = 'login.html';
+                return;
+            }
+            
+            // Show user info
+            const userName = localStorage.getItem('userName');
+            if (userName) {
+                document.getElementById('userName').textContent = userName;
+                document.getElementById('userMenu').style.display = 'flex';
+            }
+        });
+
+        function logout() {
+            localStorage.removeItem('isLoggedIn');
+            localStorage.removeItem('userEmail');
+            localStorage.removeItem('userName');
+            window.location.href = 'index.html';
+        }
+
+        function downloadReport() {
+            if (!currentAnalysisData) {
+                alert('No analysis data available for download.');
+                return;
+            }
+            
+            const reportContent = `AI DEEPFAKE DETECTION REPORT
+========================================
+
+File Information:
+- Filename: ${currentAnalysisData.filename}
+- File Type: ${currentAnalysisData.fileType}
+- File Size: ${(currentAnalysisData.fileSize / 1024 / 1024).toFixed(2)} MB
+
+Analysis Results:
+- Result: ${currentAnalysisData.result === 'REAL' ? 'Authentic Content' : 'Deepfake Detected'}
+- Confidence Score: ${currentAnalysisData.confidence}%
+- Analysis Time: ${currentAnalysisData.analysisTime}s
+- Model Version: v2.1.0
+
+Timestamp: ${currentAnalysisData.timestamp}
+
+Generated by AI Deepfake Detector
+========================================`;
+            
+            const blob = new Blob([reportContent], { type: 'text/plain' });
+            const url = URL.createObjectURL(blob);
+            const a = document.createElement('a');
+            a.href = url;
+            a.download = `deepfake_analysis_report_${currentAnalysisData.filename.split('.')[0]}.txt`;
+            document.body.appendChild(a);
+            a.click();
+            document.body.removeChild(a);
+            URL.revokeObjectURL(url);
+        }
+    </script>
+    <script src="predict.js"></script>
+</body>
+</html>

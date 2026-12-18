@@ -1,0 +1,11 @@
+﻿Dataset/
+Dataset_fixed/
+uploads/
+backend/uploads/
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+venv/
+env/
+.env
+*.db

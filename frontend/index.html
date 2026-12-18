@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Deepfake Detector</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="home-styles.css">
+    <link rel="stylesheet" href="usecases-styles.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+    <div class="background-animation"></div>
+    
+    <header class="header">
+        <div class="logo">
+            <i class="fas fa-shield-alt"></i>
+            <span>AI Deepfake Detector</span>
+        </div>
+        <nav class="nav">
+            <a href="#" class="nav-link active">Home</a>
+            <a href="about.html" class="nav-link">About</a>
+            <a href="#" class="nav-link" onclick="checkAuthAndRedirect()">Predict</a>
+            <a href="login.html" class="nav-link">Login</a>
+            <a href="register.html" class="nav-link">Register</a>
+        </nav>
+    </header>
+
+    <main class="home-main">
+        <section class="hero-banner">
+            <div class="hero-content">
+                <div class="hero-text">
+                    <h1 class="hero-title">
+                        <span class="gradient-text">AI-Powered</span><br>
+                        Deepfake Detection
+                    </h1>
+                    <p class="hero-description">
+                        Protect yourself from digital deception with our cutting-edge artificial intelligence. 
+                        Detect manipulated images and videos with 95% accuracy in seconds.
+                    </p>
+                    <div class="hero-buttons">
+                        <a href="#" class="hero-btn primary" onclick="checkAuthAndRedirect()">
+                            <i class="fas fa-search"></i>
+                            Start Detection
+                        </a>
+                        <a href="about.html" class="hero-btn secondary">
+                            <i class="fas fa-info-circle"></i>
+                            Learn More
+                        </a>
+                    </div>
+                </div>
+                <div class="hero-visual">
+                    <div class="floating-cards">
+                        <div class="demo-card real">
+                            <div class="card-header">
+                                <i class="fas fa-check-circle"></i>
+                                <span>Authentic</span>
+                            </div>
+                            <div class="confidence-demo">95% Confidence</div>
+                        </div>
+                        <div class="demo-card fake">
+                            <div class="card-header">
+                                <i class="fas fa-exclamation-triangle"></i>
+                                <span>Deepfake</span>
+                            </div>
+                            <div class="confidence-demo">87% Confidence</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="trust-indicators">
+            <div class="trust-grid">
+                <div class="trust-item">
+                    <div class="trust-number">15,000+</div>
+                    <div class="trust-label">Files Analyzed</div>
+                </div>
+                <div class="trust-item">
+                    <div class="trust-number">95%</div>
+                    <div class="trust-label">Accuracy Rate</div>
+                </div>
+                <div class="trust-item">
+                    <div class="trust-number">< 5s</div>
+                    <div class="trust-label">Analysis Time</div>
+                </div>
+                <div class="trust-item">
+                    <div class="trust-number">100%</div>
+                    <div class="trust-label">Privacy Protected</div>
+                </div>
+            </div>
+        </section>
+
+        <section class="carousel-section">
+            <h2>See Our AI in Action</h2>
+            <div class="carousel-container">
+                <div class="carousel-track" id="carouselTrack">
+                    <div class="carousel-slide active">
+                        <div class="slide-content">
+                            <div class="slide-image">
+                                <div class="demo-result real">
+                                    <i class="fas fa-check-circle"></i>
+                                    <span>AUTHENTIC</span>
+                                </div>
+                            </div>
+                            <div class="slide-text">
+                                <h3>Real Image Detection</h3>
+                                <p>Our AI accurately identifies authentic content with 95% confidence, analyzing facial features, lighting, and digital signatures.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="carousel-slide">
+                        <div class="slide-content">
+                            <div class="slide-image">
+                                <div class="demo-result fake">
+                                    <i class="fas fa-exclamation-triangle"></i>
+                                    <span>DEEPFAKE</span>
+                                </div>
+                            </div>
+                            <div class="slide-text">
+                                <h3>Deepfake Detection</h3>
+                                <p>Advanced algorithms spot AI-generated content by detecting subtle inconsistencies invisible to the human eye.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="carousel-slide">
+                        <div class="slide-content">
+                            <div class="slide-image">
+                                <div class="demo-result processing">
+                                    <i class="fas fa-cog fa-spin"></i>
+                                    <span>ANALYZING</span>
+                                </div>
+                            </div>
+                            <div class="slide-text">
+                                <h3>Real-time Processing</h3>
+                                <p>Lightning-fast analysis processes your media in under 5 seconds using optimized neural networks.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <button class="carousel-btn prev" onclick="changeSlide(-1)">
+                    <i class="fas fa-chevron-left"></i>
+                </button>
+                <button class="carousel-btn next" onclick="changeSlide(1)">
+                    <i class="fas fa-chevron-right"></i>
+                </button>
+                <div class="carousel-dots">
+                    <span class="dot active" onclick="currentSlide(1)"></span>
+                    <span class="dot" onclick="currentSlide(2)"></span>
+                    <span class="dot" onclick="currentSlide(3)"></span>
+                </div>
+            </div>
+        </section>
+
+        <section class="usecases-section">
+            <h2>Real-World Applications</h2>
+            <div class="usecases-grid">
+                <div class="usecase-card">
+                    <div class="usecase-icon">
+                        <i class="fas fa-newspaper"></i>
+                    </div>
+                    <h3>Media & Journalism</h3>
+                    <p>Verify authenticity of news content, protect against misinformation campaigns, and maintain editorial integrity.</p>
+                    <div class="usecase-examples">
+                        <span>• News verification</span>
+                        <span>• Source authentication</span>
+                        <span>• Editorial fact-checking</span>
+                    </div>
+                </div>
+                
+                <div class="usecase-card">
+                    <div class="usecase-icon">
+                        <i class="fas fa-gavel"></i>
+                    </div>
+                    <h3>Legal & Forensics</h3>
+                    <p>Provide evidence analysis for legal proceedings, investigate digital crimes, and support forensic investigations.</p>
+                    <div class="usecase-examples">
+                        <span>• Court evidence</span>
+                        <span>• Criminal investigations</span>
+                        <span>• Digital forensics</span>
+                    </div>
+                </div>
+                
+                <div class="usecase-card">
+                    <div class="usecase-icon">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                    <h3>Personal Protection</h3>
+                    <p>Protect individuals from identity theft, revenge attacks, and unauthorized use of personal images.</p>
+                    <div class="usecase-examples">
+                        <span>• Identity protection</span>
+                        <span>• Privacy safeguards</span>
+                        <span>• Personal security</span>
+                    </div>
+                </div>
+                
+                <div class="usecase-card">
+                    <div class="usecase-icon">
+                        <i class="fas fa-building"></i>
+                    </div>
+                    <h3>Corporate Security</h3>
+                    <p>Safeguard business communications, verify employee content, and protect against corporate impersonation.</p>
+                    <div class="usecase-examples">
+                        <span>• Employee verification</span>
+                        <span>• Brand protection</span>
+                        <span>• Communication security</span>
+                    </div>
+                </div>
+                
+                <div class="usecase-card">
+                    <div class="usecase-icon">
+                        <i class="fas fa-graduation-cap"></i>
+                    </div>
+                    <h3>Education & Research</h3>
+                    <p>Support academic integrity, research authenticity, and educational content verification.</p>
+                    <div class="usecase-examples">
+                        <span>• Academic verification</span>
+                        <span>• Research integrity</span>
+                        <span>• Educational content</span>
+                    </div>
+                </div>
+                
+                <div class="usecase-card">
+                    <div class="usecase-icon">
+                        <i class="fas fa-share-alt"></i>
+                    </div>
+                    <h3>Social Media</h3>
+                    <p>Combat fake content on platforms, protect user authenticity, and maintain community trust.</p>
+                    <div class="usecase-examples">
+                        <span>• Content moderation</span>
+                        <span>• User protection</span>
+                        <span>• Platform integrity</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="problem-solution">
+            <div class="problem-side">
+                <h2>The Growing Threat</h2>
+                <div class="problem-stats">
+                    <div class="stat-item">
+                        <div class="stat-number">96%</div>
+                        <div class="stat-text">of deepfake videos are non-consensual</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-number">3x</div>
+                        <div class="stat-text">increase in deepfake incidents yearly</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-number">$12.3B</div>
+                        <div class="stat-text">estimated annual damage from deepfakes</div>
+                    </div>
+                </div>
+            </div>
+            <div class="solution-side">
+                <h2>Our Solution</h2>
+                <div class="solution-features">
+                    <div class="feature-item">
+                        <i class="fas fa-brain"></i>
+                        <div>
+                            <h4>Advanced AI Detection</h4>
+                            <p>State-of-the-art neural networks trained on millions of samples</p>
+                        </div>
+                    </div>
+                    <div class="feature-item">
+                        <i class="fas fa-clock"></i>
+                        <div>
+                            <h4>Real-time Analysis</h4>
+                            <p>Get results in seconds, not minutes or hours</p>
+                        </div>
+                    </div>
+                    <div class="feature-item">
+                        <i class="fas fa-lock"></i>
+                        <div>
+                            <h4>Privacy First</h4>
+                            <p>Your files are processed securely and never stored</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="features-section">
+            <h2>Why Choose Our AI Detector?</h2>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <i class="fas fa-brain"></i>
+                    <h3>Advanced AI</h3>
+                    <p>Powered by deep learning neural networks trained on thousands of samples</p>
+                </div>
+                <div class="feature-card">
+                    <i class="fas fa-bolt"></i>
+                    <h3>Fast Analysis</h3>
+                    <p>Get results in seconds with our optimized detection algorithms</p>
+                </div>
+                <div class="feature-card">
+                    <i class="fas fa-shield-check"></i>
+                    <h3>High Accuracy</h3>
+                    <p>Achieve over 95% accuracy in detecting deepfake content</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <p>&copy; 2024 AI Deepfake Detector. Protecting digital authenticity.</p>
+    </footer>
+
+    <script>
+        let currentSlideIndex = 0;
+        const slides = document.querySelectorAll('.carousel-slide');
+        const dots = document.querySelectorAll('.dot');
+
+        function showSlide(index) {
+            slides.forEach(slide => slide.classList.remove('active'));
+            dots.forEach(dot => dot.classList.remove('active'));
+            
+            slides[index].classList.add('active');
+            dots[index].classList.add('active');
+        }
+
+        function changeSlide(direction) {
+            currentSlideIndex += direction;
+            if (currentSlideIndex >= slides.length) currentSlideIndex = 0;
+            if (currentSlideIndex < 0) currentSlideIndex = slides.length - 1;
+            showSlide(currentSlideIndex);
+        }
+
+        function currentSlide(index) {
+            currentSlideIndex = index - 1;
+            showSlide(currentSlideIndex);
+        }
+
+        function checkAuthAndRedirect() {
+            const isLoggedIn = localStorage.getItem('isLoggedIn');
+            if (isLoggedIn === 'true') {
+                window.location.href = 'predict.html';
+            } else {
+                window.location.href = 'login.html';
+            }
+        }
+
+        // Auto-advance carousel
+        setInterval(() => {
+            changeSlide(1);
+        }, 5000);
+    </script>
+</body>
+</html>
